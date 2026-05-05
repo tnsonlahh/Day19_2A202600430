@@ -1,0 +1,1372 @@
+[
+  {
+    "subject": "OpenAI",
+    "predicate": "HEADQUARTERED_IN",
+    "object": "San Francisco",
+    "subject_type": "Organization",
+    "object_type": "Location",
+    "evidence": "\"headquartered in San Francisco.\"",
+    "source_title": "OpenAI",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "DEVELOPS",
+    "object": "GPT family (generative pre-trained transformer) large language models",
+    "subject_type": "Organization",
+    "object_type": "Product",
+    "evidence": "\"OpenAI developed the generative pre-trained transformer (GPT) family of large language models\"",
+    "source_title": "OpenAI",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "DEVELOPS",
+    "object": "DALL·E series (text-to-image models)",
+    "subject_type": "Organization",
+    "object_type": "Product",
+    "evidence": "\"OpenAI developed ... the DALL-E series of text-to-image models\"",
+    "source_title": "OpenAI",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "DEVELOPS",
+    "object": "Sora series (text-to-video models)",
+    "subject_type": "Organization",
+    "object_type": "Product",
+    "evidence": "\"OpenAI developed ... the Sora series of text-to-video models\"",
+    "source_title": "OpenAI",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "CREATED",
+    "object": "ChatGPT",
+    "subject_type": "Organization",
+    "object_type": "Product",
+    "evidence": "\"Its release of ChatGPT in November 2022\"",
+    "source_title": "OpenAI",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "FOUNDED_IN",
+    "object": "December 2015",
+    "subject_type": "Organization",
+    "object_type": "Date",
+    "evidence": "\"In December 2015, OpenAI was founded as the nonprofit organization OpenAI, Inc.\"",
+    "source_title": "OpenAI",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "FOUNDED_BY",
+    "object": "Elon Musk; Sam Altman; Ilya Sutskever; Greg Brockman; Trevor Blackwell; Vicki Cheung; Andrej Karpathy; Durk Kingma; John Schulman; Pamela Vagata; Wojciech Zaremba",
+    "subject_type": "Organization",
+    "object_type": "Person(s)",
+    "evidence": "\"founded ... by Elon Musk, Sam Altman, Ilya Sutskever, Greg Brockman, Trevor Blackwell, Vicki Cheung, Andrej Karpathy, Durk Kingma, John Schulman, Pamela Vagata, and Wojciech Zaremba\"",
+    "source_title": "OpenAI",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAI"
+  },
+  {
+    "subject": "OpenAI, Inc.",
+    "predicate": "CREATED",
+    "object": "OpenAI LP",
+    "subject_type": "Organization",
+    "object_type": "Organization",
+    "evidence": "\"OpenAI formed three subsidiaries: the holding company OpenAI LP...\"",
+    "source_title": "OpenAI",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAI"
+  },
+  {
+    "subject": "OpenAI, Inc.",
+    "predicate": "CREATED",
+    "object": "OpenAI Global, LLC",
+    "subject_type": "Organization",
+    "object_type": "Organization",
+    "evidence": "\"OpenAI formed three subsidiaries: ... and the capped for-profit company OpenAI Global, LLC.\"",
+    "source_title": "OpenAI",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAI"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "INVESTED_IN",
+    "object": "OpenAI LP",
+    "subject_type": "Organization",
+    "object_type": "Organization",
+    "evidence": "\"Microsoft subsequently invested $1 billion in OpenAI LP\"",
+    "source_title": "OpenAI",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAI"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "INVESTED_IN",
+    "object": "OpenAI",
+    "subject_type": "Organization",
+    "object_type": "Organization",
+    "evidence": "\"Microsoft previously invested over $13 billion into OpenAI\"",
+    "source_title": "OpenAI",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAI"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "PARTNERED_WITH",
+    "object": "OpenAI",
+    "subject_type": "Organization",
+    "object_type": "Organization",
+    "evidence": "\"Microsoft... provides Azure cloud computing resources.\"",
+    "source_title": "OpenAI",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAI"
+  },
+  {
+    "subject": "Sam Altman",
+    "predicate": "CEO_OF",
+    "object": "OpenAI",
+    "subject_type": "Person",
+    "object_type": "Organization",
+    "evidence": "\"OpenAI's board removed Sam Altman as CEO... but reinstated him five days later\"",
+    "source_title": "OpenAI",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAI"
+  },
+  {
+    "subject": "OpenAI Foundation",
+    "predicate": "INVESTED_IN",
+    "object": "OpenAI Group PBC",
+    "subject_type": "Organization",
+    "object_type": "Organization",
+    "evidence": "\"The OpenAI Foundation holds a 26% stake in the PBC\"",
+    "source_title": "OpenAI",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAI"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "INVESTED_IN",
+    "object": "OpenAI Group PBC",
+    "subject_type": "Organization",
+    "object_type": "Organization",
+    "evidence": "\"Microsoft holds a 27% stake\"",
+    "source_title": "OpenAI",
+    "source_url": "https://en.wikipedia.org/wiki/OpenAI"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "HEADQUARTERED_IN",
+    "object": "San Francisco",
+    "subject_type": "Company",
+    "object_type": "City",
+    "evidence": "Anthropic is an American artificial intelligence (AI) company headquartered in San Francisco.",
+    "source_title": "Anthropic",
+    "source_url": "https://en.wikipedia.org/wiki/Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "FOUNDED_IN",
+    "object": "2021",
+    "subject_type": "Company",
+    "object_type": "Year",
+    "evidence": "Anthropic was founded in 2021 by seven former employees of OpenAI...",
+    "source_title": "Anthropic",
+    "source_url": "https://en.wikipedia.org/wiki/Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "FOUNDED_BY",
+    "object": "Dario Amodei",
+    "subject_type": "Company",
+    "object_type": "Person",
+    "evidence": "Anthropic was founded in 2021 by seven former employees of OpenAI, including siblings Daniela Amodei and Dario Amodei...",
+    "source_title": "Anthropic",
+    "source_url": "https://en.wikipedia.org/wiki/Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "FOUNDED_BY",
+    "object": "Daniela Amodei",
+    "subject_type": "Company",
+    "object_type": "Person",
+    "evidence": "Anthropic was founded in 2021 by seven former employees of OpenAI, including siblings Daniela Amodei and Dario Amodei...",
+    "source_title": "Anthropic",
+    "source_url": "https://en.wikipedia.org/wiki/Anthropic"
+  },
+  {
+    "subject": "Dario Amodei",
+    "predicate": "CEO_OF",
+    "object": "Anthropic",
+    "subject_type": "Person",
+    "object_type": "Company",
+    "evidence": "Anthropic was founded in 2021 by former members of OpenAI, including siblings Daniela Amodei and Dario Amodei, who are president and CEO, respectively.",
+    "source_title": "Anthropic",
+    "source_url": "https://en.wikipedia.org/wiki/Anthropic"
+  },
+  {
+    "subject": "Daniela Amodei",
+    "predicate": "PRESIDENT_OF",
+    "object": "Anthropic",
+    "subject_type": "Person",
+    "object_type": "Company",
+    "evidence": "Anthropic was founded in 2021 by former members of OpenAI, including siblings Daniela Amodei and Dario Amodei, who are president and CEO, respectively.",
+    "source_title": "Anthropic",
+    "source_url": "https://en.wikipedia.org/wiki/Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "DEVELOPS",
+    "object": "Claude (large language model series)",
+    "subject_type": "Company",
+    "object_type": "Product",
+    "evidence": "It has developed a range of large language models (LLMs) named Claude and focuses on AI safety.",
+    "source_title": "Anthropic",
+    "source_url": "https://en.wikipedia.org/wiki/Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "VALUED_AT",
+    "object": "US$380 billion (February 2026)",
+    "subject_type": "Company",
+    "object_type": "Valuation",
+    "evidence": "The company is privately held and, as of February 2026, had an estimated value of $380 billion.",
+    "source_title": "Anthropic",
+    "source_url": "https://en.wikipedia.org/wiki/Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "ACQUIRED",
+    "object": "Bun",
+    "subject_type": "Company",
+    "object_type": "Company",
+    "evidence": "In December 2025, Anthropic acquired Bun to improve the speed and stability of Claude Code.",
+    "source_title": "Anthropic",
+    "source_url": "https://en.wikipedia.org/wiki/Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "PARTNERED_WITH",
+    "object": "Palantir",
+    "subject_type": "Company",
+    "object_type": "Company",
+    "evidence": "In November 2024, Anthropic partnered with Palantir and Amazon Web Services to provide the Claude model to U.S. intelligence and defense agencies.",
+    "source_title": "Anthropic",
+    "source_url": "https://en.wikipedia.org/wiki/Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "PARTNERED_WITH",
+    "object": "Amazon Web Services (AWS)",
+    "subject_type": "Company",
+    "object_type": "Organization",
+    "evidence": "As part of the deal, Anthropic uses Amazon Web Services (AWS) as its primary cloud provider and makes its AI models available to AWS customers.",
+    "source_title": "Anthropic",
+    "source_url": "https://en.wikipedia.org/wiki/Anthropic"
+  },
+  {
+    "subject": "Amazon",
+    "predicate": "INVESTED_IN",
+    "object": "Anthropic",
+    "subject_type": "Company",
+    "object_type": "Company",
+    "evidence": "Amazon became a minority stakeholder by initially investing $1.25 billion and planning a total investment of $4 billion... The remaining $2.75 billion was invested in March 2024. In November 2024, Amazon invested another $4 billion.",
+    "source_title": "Anthropic",
+    "source_url": "https://en.wikipedia.org/wiki/Anthropic"
+  },
+  {
+    "subject": "Google",
+    "predicate": "INVESTED_IN",
+    "object": "Anthropic",
+    "subject_type": "Company",
+    "object_type": "Company",
+    "evidence": "In October 2023, Google invested $500 million in Anthropic and committed to an additional $1.5 billion over time. In March 2025, Google agreed to invest another $1 billion in Anthropic.",
+    "source_title": "Anthropic",
+    "source_url": "https://en.wikipedia.org/wiki/Anthropic"
+  },
+  {
+    "subject": "Anthropic",
+    "predicate": "OPERATES_AS",
+    "object": "Public benefit corporation",
+    "subject_type": "Company",
+    "object_type": "LegalStructure",
+    "evidence": "Anthropic operates as a public benefit corporation.",
+    "source_title": "Anthropic",
+    "source_url": "https://en.wikipedia.org/wiki/Anthropic"
+  },
+  {
+    "subject": "DeepMind Technologies Limited",
+    "predicate": "FOUNDED_IN",
+    "object": "United Kingdom (November 2010)",
+    "subject_type": "COMPANY",
+    "object_type": "LOCATION",
+    "evidence": "\"Founded in the UK in 2010\"; \"founded by Demis Hassabis, Shane Legg and Mustafa Suleyman in November 2010.\"",
+    "source_title": "Google DeepMind",
+    "source_url": "https://en.wikipedia.org/wiki/Google_DeepMind"
+  },
+  {
+    "subject": "DeepMind Technologies Limited",
+    "predicate": "FOUNDED_BY",
+    "object": "Demis Hassabis",
+    "subject_type": "COMPANY",
+    "object_type": "PERSON",
+    "evidence": "\"founded by Demis Hassabis, Shane Legg and Mustafa Suleyman in November 2010.\"",
+    "source_title": "Google DeepMind",
+    "source_url": "https://en.wikipedia.org/wiki/Google_DeepMind"
+  },
+  {
+    "subject": "DeepMind Technologies Limited",
+    "predicate": "FOUNDED_BY",
+    "object": "Shane Legg",
+    "subject_type": "COMPANY",
+    "object_type": "PERSON",
+    "evidence": "\"founded by Demis Hassabis, Shane Legg and Mustafa Suleyman in November 2010.\"",
+    "source_title": "Google DeepMind",
+    "source_url": "https://en.wikipedia.org/wiki/Google_DeepMind"
+  },
+  {
+    "subject": "DeepMind Technologies Limited",
+    "predicate": "FOUNDED_BY",
+    "object": "Mustafa Suleyman",
+    "subject_type": "COMPANY",
+    "object_type": "PERSON",
+    "evidence": "\"founded by Demis Hassabis, Shane Legg and Mustafa Suleyman in November 2010.\"",
+    "source_title": "Google DeepMind",
+    "source_url": "https://en.wikipedia.org/wiki/Google_DeepMind"
+  },
+  {
+    "subject": "DeepMind Technologies Limited",
+    "predicate": "ACQUIRED_BY",
+    "object": "Google",
+    "subject_type": "COMPANY",
+    "object_type": "COMPANY",
+    "evidence": "\"On 26 January 2014, Google confirmed its acquisition of DeepMind\" (reported price between $400 million and $650 million).",
+    "source_title": "Google DeepMind",
+    "source_url": "https://en.wikipedia.org/wiki/Google_DeepMind"
+  },
+  {
+    "subject": "DeepMind Technologies Limited",
+    "predicate": "SUBSIDIARY_OF",
+    "object": "Alphabet Inc.",
+    "subject_type": "COMPANY",
+    "object_type": "COMPANY",
+    "evidence": "\"DeepMind ... is a British-American artificial intelligence (AI) research laboratory which serves as a subsidiary of Alphabet Inc.\"",
+    "source_title": "Google DeepMind",
+    "source_url": "https://en.wikipedia.org/wiki/Google_DeepMind"
+  },
+  {
+    "subject": "DeepMind Technologies Limited",
+    "predicate": "MERGED_WITH",
+    "object": "Google Brain",
+    "subject_type": "COMPANY",
+    "object_type": "ORGANIZATION",
+    "evidence": "\"merged with Google AI's Google Brain division to become Google DeepMind in April 2023.\"",
+    "source_title": "Google DeepMind",
+    "source_url": "https://en.wikipedia.org/wiki/Google_DeepMind"
+  },
+  {
+    "subject": "DeepMind Technologies Limited",
+    "predicate": "HEADQUARTERED_IN",
+    "object": "London",
+    "subject_type": "COMPANY",
+    "object_type": "LOCATION",
+    "evidence": "\"The company is headquartered in London\"",
+    "source_title": "Google DeepMind",
+    "source_url": "https://en.wikipedia.org/wiki/Google_DeepMind"
+  },
+  {
+    "subject": "DeepMind Technologies Limited",
+    "predicate": "HAS_RESEARCH_CENTER_IN",
+    "object": "United States; Canada; France; Germany; Switzerland",
+    "subject_type": "COMPANY",
+    "object_type": "MULTIPLE_LOCATIONS",
+    "evidence": "\"with research centres in the United States, Canada, France, Germany, and Switzerland.\"",
+    "source_title": "Google DeepMind",
+    "source_url": "https://en.wikipedia.org/wiki/Google_DeepMind"
+  },
+  {
+    "subject": "DeepMind Technologies Limited",
+    "predicate": "CREATED",
+    "object": "AlphaGo",
+    "subject_type": "COMPANY",
+    "object_type": "TECHNOLOGY",
+    "evidence": "\"AlphaGo, developed by DeepMind, beat Lee Sedol ... in March 2016\"",
+    "source_title": "Google DeepMind",
+    "source_url": "https://en.wikipedia.org/wiki/Google_DeepMind"
+  },
+  {
+    "subject": "DeepMind Technologies Limited",
+    "predicate": "CREATED",
+    "object": "AlphaZero",
+    "subject_type": "COMPANY",
+    "object_type": "TECHNOLOGY",
+    "evidence": "\"AlphaZero, a modified version of AlphaGo Zero, gained superhuman abilities at chess and shogi.\"",
+    "source_title": "Google DeepMind",
+    "source_url": "https://en.wikipedia.org/wiki/Google_DeepMind"
+  },
+  {
+    "subject": "DeepMind Technologies Limited",
+    "predicate": "CREATED",
+    "object": "MuZero",
+    "subject_type": "COMPANY",
+    "object_type": "TECHNOLOGY",
+    "evidence": "\"In 2019, DeepMind released a new model named MuZero that mastered the domains of Go, chess, shogi, and Atari 2600 games without human data...\"",
+    "source_title": "Google DeepMind",
+    "source_url": "https://en.wikipedia.org/wiki/Google_DeepMind"
+  },
+  {
+    "subject": "DeepMind Technologies Limited",
+    "predicate": "CREATED",
+    "object": "AlphaFold",
+    "subject_type": "COMPANY",
+    "object_type": "TECHNOLOGY",
+    "evidence": "\"In 2020, DeepMind made significant advances ... with AlphaFold, which achieved state of the art records on benchmark tests for protein folding prediction.\"",
+    "source_title": "Google DeepMind",
+    "source_url": "https://en.wikipedia.org/wiki/Google_DeepMind"
+  },
+  {
+    "subject": "DeepMind Technologies Limited",
+    "predicate": "DEVELOPS",
+    "object": "Gemini; Imagen; Veo; Lyria",
+    "subject_type": "COMPANY",
+    "object_type": "PRODUCTS",
+    "evidence": "\"Google DeepMind has become responsible for the development of Gemini ... and other generative AI tools, such as the text-to-image model Imagen, the text-to-video model Veo, and the text-to-music model Lyria.\"",
+    "source_title": "Google DeepMind",
+    "source_url": "https://en.wikipedia.org/wiki/Google_DeepMind"
+  },
+  {
+    "subject": "Founders Fund",
+    "predicate": "INVESTED_IN",
+    "object": "DeepMind Technologies Limited",
+    "subject_type": "INVESTOR",
+    "object_type": "COMPANY",
+    "evidence": "\"Major venture capital firms Horizons Ventures and Founders Fund invested in the company\"",
+    "source_title": "Google DeepMind",
+    "source_url": "https://en.wikipedia.org/wiki/Google_DeepMind"
+  },
+  {
+    "subject": "Google LLC",
+    "predicate": "FOUNDED_IN",
+    "object": "1998",
+    "subject_type": "Organization",
+    "object_type": "Year",
+    "evidence": "\"Google was founded in 1998 by American computer scientists Larry Page and Sergey Brin.\"",
+    "source_title": "Google",
+    "source_url": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "subject": "Google LLC",
+    "predicate": "FOUNDED_BY",
+    "object": "Larry Page",
+    "subject_type": "Organization",
+    "object_type": "Person",
+    "evidence": "\"Google was founded in 1998 by American computer scientists Larry Page and Sergey Brin.\"",
+    "source_title": "Google",
+    "source_url": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "subject": "Google LLC",
+    "predicate": "FOUNDED_BY",
+    "object": "Sergey Brin",
+    "subject_type": "Organization",
+    "object_type": "Person",
+    "evidence": "\"Google was founded in 1998 by American computer scientists Larry Page and Sergey Brin.\"",
+    "source_title": "Google",
+    "source_url": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "subject": "Google LLC",
+    "predicate": "SUBSIDIARY_OF",
+    "object": "Alphabet Inc.",
+    "subject_type": "Organization",
+    "object_type": "Organization",
+    "evidence": "\"In 2015, Google was reorganized as a wholly owned subsidiary of Alphabet Inc.\"",
+    "source_title": "Google",
+    "source_url": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "subject": "Sundar Pichai",
+    "predicate": "CEO_OF",
+    "object": "Google LLC",
+    "subject_type": "Person",
+    "object_type": "Organization",
+    "evidence": "\"Sundar Pichai was appointed CEO of Google in 2015, replacing Larry Page...\"",
+    "source_title": "Google",
+    "source_url": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "subject": "Sundar Pichai",
+    "predicate": "CEO_OF",
+    "object": "Alphabet Inc.",
+    "subject_type": "Person",
+    "object_type": "Organization",
+    "evidence": "\"In 2019, Pichai also became the CEO of Alphabet.\"",
+    "source_title": "Google",
+    "source_url": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "subject": "PageRank",
+    "predicate": "CREATED",
+    "object": "Larry Page",
+    "subject_type": "Algorithm",
+    "object_type": "Person",
+    "evidence": "\"They called this algorithm PageRank; it determined a website's relevance... Page told his ideas to Hassan, who began writing the code to implement Page's ideas.\"",
+    "source_title": "Google",
+    "source_url": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "subject": "Andy Bechtolsheim",
+    "predicate": "INVESTED_IN",
+    "object": "Google LLC",
+    "subject_type": "Person",
+    "object_type": "Organization",
+    "evidence": "\"Google was initially funded by an August 1998 investment of $100,000 from Andy Bechtolsheim.\"",
+    "source_title": "Google",
+    "source_url": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "subject": "Kleiner Perkins",
+    "predicate": "INVESTED_IN",
+    "object": "Google LLC",
+    "subject_type": "Organization",
+    "object_type": "Organization",
+    "evidence": "\"a new $25 million round of funding was announced on June 7, 1999, with major investors including the venture capital firms Kleiner Perkins and Sequoia Capital.\"",
+    "source_title": "Google",
+    "source_url": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "subject": "Sequoia Capital",
+    "predicate": "INVESTED_IN",
+    "object": "Google LLC",
+    "subject_type": "Organization",
+    "object_type": "Organization",
+    "evidence": "\"a new $25 million round of funding was announced on June 7, 1999, with major investors including the venture capital firms Kleiner Perkins and Sequoia Capital.\"",
+    "source_title": "Google",
+    "source_url": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "subject": "Craig Silverstein",
+    "predicate": "WORKED_AT",
+    "object": "Google LLC",
+    "subject_type": "Person",
+    "object_type": "Organization",
+    "evidence": "\"Craig Silverstein, a fellow PhD student at Stanford, was hired as the first employee.\"",
+    "source_title": "Google",
+    "source_url": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "subject": "Google LLC",
+    "predicate": "DEVELOPS",
+    "object": "TensorFlow",
+    "subject_type": "Organization",
+    "object_type": "Software",
+    "evidence": "\"These products... machine learning APIs (TensorFlow)...\"",
+    "source_title": "Google",
+    "source_url": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "subject": "Google LLC",
+    "predicate": "DEVELOPS",
+    "object": "Android",
+    "subject_type": "Organization",
+    "object_type": "Operating system",
+    "evidence": "\"These products address a wide range of use cases, including... operating systems (Android and ChromeOS)...\"",
+    "source_title": "Google",
+    "source_url": "https://en.wikipedia.org/wiki/Google"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "HEADQUARTERED_IN",
+    "object": "Redmond, Washington",
+    "subject_type": "Company",
+    "object_type": "Location",
+    "evidence": "Microsoft Corporation is an American multinational technology company headquartered in Redmond, Washington.",
+    "source_title": "Microsoft",
+    "source_url": "https://en.wikipedia.org/wiki/Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "FOUNDED_BY",
+    "object": "Bill Gates",
+    "subject_type": "Company",
+    "object_type": "Person",
+    "evidence": "Founded in 1975 by Bill Gates and Paul Allen to market BASIC interpreters for the Altair 8800,",
+    "source_title": "Microsoft",
+    "source_url": "https://en.wikipedia.org/wiki/Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "FOUNDED_BY",
+    "object": "Paul Allen",
+    "subject_type": "Company",
+    "object_type": "Person",
+    "evidence": "Founded in 1975 by Bill Gates and Paul Allen to market BASIC interpreters for the Altair 8800,",
+    "source_title": "Microsoft",
+    "source_url": "https://en.wikipedia.org/wiki/Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "FOUNDED_IN",
+    "object": "April 4, 1975",
+    "subject_type": "Company",
+    "object_type": "Date",
+    "evidence": "Gates and Allen established Microsoft on April 4, 1975, with Gates as CEO,",
+    "source_title": "Microsoft",
+    "source_url": "https://en.wikipedia.org/wiki/Microsoft"
+  },
+  {
+    "subject": "Bill Gates",
+    "predicate": "CEO_OF",
+    "object": "Microsoft",
+    "subject_type": "Person",
+    "object_type": "Company",
+    "evidence": "Gates and Allen established Microsoft on April 4, 1975, with Gates as CEO,",
+    "source_title": "Microsoft",
+    "source_url": "https://en.wikipedia.org/wiki/Microsoft"
+  },
+  {
+    "subject": "Steve Ballmer",
+    "predicate": "CEO_OF",
+    "object": "Microsoft",
+    "subject_type": "Person",
+    "object_type": "Company",
+    "evidence": "Steve Ballmer replaced Gates as CEO in 2000.",
+    "source_title": "Microsoft",
+    "source_url": "https://en.wikipedia.org/wiki/Microsoft"
+  },
+  {
+    "subject": "Satya Nadella",
+    "predicate": "CEO_OF",
+    "object": "Microsoft",
+    "subject_type": "Person",
+    "object_type": "Company",
+    "evidence": "Since Satya Nadella became CEO in 2014, the company has changed focus towards cloud computing and acquired LinkedIn in 2016.",
+    "source_title": "Microsoft",
+    "source_url": "https://en.wikipedia.org/wiki/Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "DEVELOPS",
+    "object": "Windows",
+    "subject_type": "Company",
+    "object_type": "Software Product",
+    "evidence": "Its best-known software products are the Windows line of operating systems",
+    "source_title": "Microsoft",
+    "source_url": "https://en.wikipedia.org/wiki/Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "DEVELOPS",
+    "object": "Microsoft Office",
+    "subject_type": "Company",
+    "object_type": "Software Suite",
+    "evidence": "Its best-known software products are the Windows line of operating systems and the Microsoft Office and Microsoft 365 suite of productivity applications",
+    "source_title": "Microsoft",
+    "source_url": "https://en.wikipedia.org/wiki/Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "DEVELOPS",
+    "object": "Azure",
+    "subject_type": "Company",
+    "object_type": "Cloud Platform",
+    "evidence": "In the enterprise and development fields, Microsoft most notably provides the Azure cloud computing platform",
+    "source_title": "Microsoft",
+    "source_url": "https://en.wikipedia.org/wiki/Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "DEVELOPS",
+    "object": "Xbox",
+    "subject_type": "Company",
+    "object_type": "Product Line",
+    "evidence": "Its flagship hardware products are the Surface lineup of PCs and the Xbox brand of video game consoles",
+    "source_title": "Microsoft",
+    "source_url": "https://en.wikipedia.org/wiki/Microsoft"
+  },
+  {
+    "subject": "LinkedIn",
+    "predicate": "ACQUIRED_BY",
+    "object": "Microsoft",
+    "subject_type": "Company",
+    "object_type": "Company",
+    "evidence": "Since Satya Nadella became CEO in 2014, the company has changed focus towards cloud computing and acquired LinkedIn in 2016.",
+    "source_title": "Microsoft",
+    "source_url": "https://en.wikipedia.org/wiki/Microsoft"
+  },
+  {
+    "subject": "Activision Blizzard",
+    "predicate": "ACQUIRED_BY",
+    "object": "Microsoft",
+    "subject_type": "Company",
+    "object_type": "Company",
+    "evidence": "Under his direction, the company has expanded its video gaming business to support the Xbox brand, establishing the Microsoft Gaming division in 2022 and acquiring Activision Blizzard in 2023.",
+    "source_title": "Microsoft",
+    "source_url": "https://en.wikipedia.org/wiki/Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "CREATED",
+    "object": "Microsoft Gaming division",
+    "subject_type": "Company",
+    "object_type": "OrganizationUnit",
+    "evidence": "Under his direction, the company has expanded its video gaming business to support the Xbox brand, establishing the Microsoft Gaming division in 2022",
+    "source_title": "Microsoft",
+    "source_url": "https://en.wikipedia.org/wiki/Microsoft"
+  },
+  {
+    "subject": "Meta Platforms, Inc.",
+    "predicate": "HEADQUARTERED_IN",
+    "object": "Menlo Park, California",
+    "subject_type": "Company",
+    "object_type": "Place",
+    "evidence": "Meta Platforms, Inc. (doing business as Meta) is an American multinational technology company headquartered in Menlo Park, California.",
+    "source_title": "Meta Platforms",
+    "source_url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "subject": "Meta Platforms, Inc.",
+    "predicate": "OWNS",
+    "object": "Facebook",
+    "subject_type": "Company",
+    "object_type": "Platform",
+    "evidence": "Meta owns and operates several prominent social media platforms and communication services, including Facebook, Instagram, WhatsApp, Messenger, Threads, and Manus.",
+    "source_title": "Meta Platforms",
+    "source_url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "subject": "Meta Platforms, Inc.",
+    "predicate": "OWNS",
+    "object": "Instagram",
+    "subject_type": "Company",
+    "object_type": "Platform",
+    "evidence": "Meta owns and operates several prominent social media platforms and communication services, including Facebook, Instagram, WhatsApp, Messenger, Threads, and Manus.",
+    "source_title": "Meta Platforms",
+    "source_url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "subject": "Meta Platforms, Inc.",
+    "predicate": "OWNS",
+    "object": "WhatsApp",
+    "subject_type": "Company",
+    "object_type": "Platform",
+    "evidence": "Meta owns and operates several prominent social media platforms and communication services, including Facebook, Instagram, WhatsApp, Messenger, Threads, and Manus.",
+    "source_title": "Meta Platforms",
+    "source_url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "subject": "Meta Platforms, Inc.",
+    "predicate": "OWNS",
+    "object": "Messenger",
+    "subject_type": "Company",
+    "object_type": "Platform",
+    "evidence": "Meta owns and operates several prominent social media platforms and communication services, including Facebook, Instagram, WhatsApp, Messenger, Threads, and Manus.",
+    "source_title": "Meta Platforms",
+    "source_url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "subject": "Meta Platforms, Inc.",
+    "predicate": "CREATED_AS",
+    "object": "TheFacebook, Inc.",
+    "subject_type": "Company",
+    "object_type": "Name",
+    "evidence": "The company was originally established in 2004 as TheFacebook, Inc., and was renamed Facebook, Inc. in 2005.",
+    "source_title": "Meta Platforms",
+    "source_url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "subject": "Meta Platforms, Inc.",
+    "predicate": "FOUNDED_IN",
+    "object": "2004",
+    "subject_type": "Company",
+    "object_type": "Year",
+    "evidence": "The company was originally established in 2004 as TheFacebook, Inc., and was renamed Facebook, Inc. in 2005.",
+    "source_title": "Meta Platforms",
+    "source_url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "subject": "Facebook, Inc.",
+    "predicate": "REBRANDED_AS",
+    "object": "Meta Platforms, Inc.",
+    "subject_type": "Company",
+    "object_type": "Company",
+    "evidence": "In 2021, it rebranded as Meta Platforms, Inc. to reflect a strategic shift toward developing the metaverse.",
+    "source_title": "Meta Platforms",
+    "source_url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "subject": "Meta Platforms, Inc.",
+    "predicate": "AD_REVENUE_SHARE",
+    "object": "97.8%",
+    "subject_type": "Company",
+    "object_type": "Percentage",
+    "evidence": "The company also operates an advertising network for its own sites and third parties; as of 2023, advertising accounted for 97.8 percent of its total revenue.",
+    "source_title": "Meta Platforms",
+    "source_url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "subject": "Facebook, Inc.",
+    "predicate": "FILED_FOR_IPO_ON",
+    "object": "2012-01-01",
+    "subject_type": "Company",
+    "object_type": "Date",
+    "evidence": "Facebook filed for an initial public offering (IPO) on January 1, 2012.",
+    "source_title": "Meta Platforms",
+    "source_url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "subject": "Facebook, Inc.",
+    "predicate": "IPO_RAISED",
+    "object": "$16 billion",
+    "subject_type": "Company",
+    "object_type": "Amount",
+    "evidence": "The IPO raised $16 billion, making it the third-largest in US history.",
+    "source_title": "Meta Platforms",
+    "source_url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "subject": "Meta Platforms, Inc.",
+    "predicate": "RANKED_ON",
+    "object": "31st on the Forbes Global 2000 (2023)",
+    "subject_type": "Company",
+    "object_type": "Rank",
+    "evidence": "In 2023, Meta was ranked 31st on the Forbes Global 2000 list of the world's largest public companies.",
+    "source_title": "Meta Platforms",
+    "source_url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "subject": "Meta Platforms, Inc.",
+    "predicate": "RANKED_3RD_IN_R_AND_D_SPENDING",
+    "object": "US$35.3 billion (2022)",
+    "subject_type": "Company",
+    "object_type": "Amount",
+    "evidence": "As of 2022, it was the world's third-largest spender on research and development, with R&D expenses totaling US$35.3 billion.",
+    "source_title": "Meta Platforms",
+    "source_url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "HEADQUARTERED_IN",
+    "object": "Santa Clara, California",
+    "subject_type": "Company",
+    "object_type": "Location",
+    "evidence": "\"Nvidia Corporation ... is an American technology company headquartered in Santa Clara, California.\"",
+    "source_title": "Nvidia",
+    "source_url": "https://en.wikipedia.org/wiki/Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "FOUNDED_IN",
+    "object": "April 5, 1993",
+    "subject_type": "Company",
+    "object_type": "Date",
+    "evidence": "\"Nvidia was founded on April 5, 1993, by Jensen Huang, Chris Malachowsky, and Curtis Priem.\"",
+    "source_title": "Nvidia",
+    "source_url": "https://en.wikipedia.org/wiki/Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "FOUNDED_BY",
+    "object": "Jensen Huang",
+    "subject_type": "Company",
+    "object_type": "Person",
+    "evidence": "\"Founded in 1993 by Jensen Huang, Chris Malachowsky, and Curtis Priem\"",
+    "source_title": "Nvidia",
+    "source_url": "https://en.wikipedia.org/wiki/Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "FOUNDED_BY",
+    "object": "Chris Malachowsky",
+    "subject_type": "Company",
+    "object_type": "Person",
+    "evidence": "\"Founded in 1993 by Jensen Huang, Chris Malachowsky, and Curtis Priem\"",
+    "source_title": "Nvidia",
+    "source_url": "https://en.wikipedia.org/wiki/Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "FOUNDED_BY",
+    "object": "Curtis Priem",
+    "subject_type": "Company",
+    "object_type": "Person",
+    "evidence": "\"Founded in 1993 by Jensen Huang, Chris Malachowsky, and Curtis Priem\"",
+    "source_title": "Nvidia",
+    "source_url": "https://en.wikipedia.org/wiki/Nvidia"
+  },
+  {
+    "subject": "Jensen Huang",
+    "predicate": "CEO_OF",
+    "object": "Nvidia",
+    "subject_type": "Person",
+    "object_type": "Company",
+    "evidence": "\"Huang decided to leave LSI and become the chief executive officer of their new startup.\"",
+    "source_title": "Nvidia",
+    "source_url": "https://en.wikipedia.org/wiki/Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "DEVELOPS",
+    "object": "Graphics Processing Units (GPUs)",
+    "subject_type": "Company",
+    "object_type": "Product",
+    "evidence": "\"The company develops graphics processing units (GPUs), systems on chips (SoCs), and application programming interfaces (APIs)...\"",
+    "source_title": "Nvidia",
+    "source_url": "https://en.wikipedia.org/wiki/Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "CREATED",
+    "object": "CUDA",
+    "subject_type": "Company",
+    "object_type": "Software",
+    "evidence": "\"the company invested over a billion dollars to develop CUDA, a software platform and API that enabled GPUs to run massively parallel programs...\"",
+    "source_title": "Nvidia",
+    "source_url": "https://en.wikipedia.org/wiki/Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "PROVIDED_CHIPS_FOR",
+    "object": "TOP500 supercomputers",
+    "subject_type": "Company",
+    "object_type": "SupercomputerIndex",
+    "evidence": "\"provided chips for over 75% of the world's TOP500 supercomputers.\"",
+    "source_title": "Nvidia",
+    "source_url": "https://en.wikipedia.org/wiki/Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "HELD_MARKET_SHARE",
+    "object": "92% of the discrete desktop and laptop GPU market (Q1 2025)",
+    "subject_type": "Company",
+    "object_type": "Market",
+    "evidence": "\"As of the first quarter of 2025, Nvidia held a 92% share of the discrete desktop and laptop GPU market.\"",
+    "source_title": "Nvidia",
+    "source_url": "https://en.wikipedia.org/wiki/Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "ACQUIRED_INTELLECTUAL_ASSETS_OF",
+    "object": "3dfx",
+    "subject_type": "Company",
+    "object_type": "Company",
+    "evidence": "\"In December 2000, Nvidia reached an agreement to acquire the intellectual assets of its one-time rival 3dfx.\"",
+    "source_title": "Nvidia",
+    "source_url": "https://en.wikipedia.org/wiki/Nvidia"
+  },
+  {
+    "subject": "Sega",
+    "predicate": "INVESTED_IN",
+    "object": "Nvidia",
+    "subject_type": "Company",
+    "object_type": "Company",
+    "evidence": "\"Sega's management [was persuaded] to invest $5 million into the company.\"",
+    "source_title": "Nvidia",
+    "source_url": "https://en.wikipedia.org/wiki/Nvidia"
+  },
+  {
+    "subject": "Nvidia",
+    "predicate": "OPERATES",
+    "object": "GeForce Now",
+    "subject_type": "Company",
+    "object_type": "Service",
+    "evidence": "\"...and operates the GeForce Now cloud gaming service.\"",
+    "source_title": "Nvidia",
+    "source_url": "https://en.wikipedia.org/wiki/Nvidia"
+  },
+  {
+    "subject": "International Business Machines Corporation (IBM)",
+    "predicate": "HEADQUARTERED_IN",
+    "object": "Armonk, New York",
+    "subject_type": "company",
+    "object_type": "place",
+    "evidence": "International Business Machines Corporation ... is an American multinational technology company headquartered in Armonk, New York",
+    "source_title": "IBM",
+    "source_url": "https://en.wikipedia.org/wiki/IBM"
+  },
+  {
+    "subject": "Computing-Tabulating-Recording Company (CTR)",
+    "predicate": "FOUNDED_BY",
+    "object": "Charles Ranlett Flint",
+    "subject_type": "company",
+    "object_type": "person",
+    "evidence": "On June 16, 1911, their four companies were amalgamated in New York State by Charles Ranlett Flint forming ... the Computing-Tabulating-Recording Company (CTR)",
+    "source_title": "IBM",
+    "source_url": "https://en.wikipedia.org/wiki/IBM"
+  },
+  {
+    "subject": "International Business Machines Corporation (IBM)",
+    "predicate": "FOUNDED_IN",
+    "object": "1911-06-16",
+    "subject_type": "company",
+    "object_type": "date",
+    "evidence": "On June 16, 1911, their four companies were amalgamated ... forming ... the Computing-Tabulating-Recording Company (CTR)",
+    "source_title": "IBM",
+    "source_url": "https://en.wikipedia.org/wiki/IBM"
+  },
+  {
+    "subject": "Computing-Tabulating-Recording Company (CTR)",
+    "predicate": "RENAMED_TO",
+    "object": "International Business Machines (IBM)",
+    "subject_type": "company",
+    "object_type": "company",
+    "evidence": "Watson never liked the clumsy hyphenated name \"Computing-Tabulating-Recording Company\" ... the name was changed on February 14, 1924.",
+    "source_title": "IBM",
+    "source_url": "https://en.wikipedia.org/wiki/IBM"
+  },
+  {
+    "subject": "Deutsche Hollerith Maschinen GmbH (Dehomag)",
+    "predicate": "SUBSIDIARY_OF",
+    "object": "International Business Machines Corporation (IBM)",
+    "subject_type": "company",
+    "object_type": "company",
+    "evidence": "IBM's majority-owned German subsidiary, Deutsche Hollerith Maschinen GmbH (Dehomag), supplied this equipment",
+    "source_title": "IBM",
+    "source_url": "https://en.wikipedia.org/wiki/IBM"
+  },
+  {
+    "subject": "International Business Machines Corporation (IBM)",
+    "predicate": "CREATED",
+    "object": "IBM System/360",
+    "subject_type": "company",
+    "object_type": "product",
+    "evidence": "On April 7, 1964, IBM launched the first computer system family, the IBM System/360.",
+    "source_title": "IBM",
+    "source_url": "https://en.wikipedia.org/wiki/IBM"
+  },
+  {
+    "subject": "International Business Machines Corporation (IBM)",
+    "predicate": "CREATED",
+    "object": "hard disk drive",
+    "subject_type": "company",
+    "object_type": "invention",
+    "evidence": "The IBM 305 RAMAC introduced the hard disk drive in 1956.",
+    "source_title": "IBM",
+    "source_url": "https://en.wikipedia.org/wiki/IBM"
+  },
+  {
+    "subject": "IBM microcomputer division",
+    "predicate": "ACQUIRED_BY",
+    "object": "Lenovo",
+    "subject_type": "business_unit",
+    "object_type": "company",
+    "evidence": "Since the 1990s, IBM has concentrated on ...; it sold its microcomputer division to Lenovo in 2005.",
+    "source_title": "IBM",
+    "source_url": "https://en.wikipedia.org/wiki/IBM"
+  },
+  {
+    "subject": "Thomas J. Watson Sr.",
+    "predicate": "WORKED_AT",
+    "object": "Computing-Tabulating-Recording Company (CTR)",
+    "subject_type": "person",
+    "object_type": "company",
+    "evidence": "Watson joined CTR as general manager and then, 11 months later, was made President",
+    "source_title": "IBM",
+    "source_url": "https://en.wikipedia.org/wiki/IBM"
+  },
+  {
+    "subject": "International Business Machines Corporation (IBM)",
+    "predicate": "DEVELOPS",
+    "object": "quantum computing",
+    "subject_type": "company",
+    "object_type": "research_area",
+    "evidence": "The company has made inroads in advanced computer chips, quantum computing, artificial intelligence, and data infrastructure.",
+    "source_title": "IBM",
+    "source_url": "https://en.wikipedia.org/wiki/IBM"
+  },
+  {
+    "subject": "Forrest Parry",
+    "predicate": "CREATED",
+    "object": "magnetic stripe card",
+    "subject_type": "person",
+    "object_type": "invention",
+    "evidence": "In 1969, IBM engineer Forrest Parry invented the magnetic stripe card that would become ubiquitous for credit/debit/ATM cards.",
+    "source_title": "IBM",
+    "source_url": "https://en.wikipedia.org/wiki/IBM"
+  },
+  {
+    "subject": "Arthur L. Samuel",
+    "predicate": "CREATED",
+    "object": "machine-learning checkers program on an IBM 704",
+    "subject_type": "person",
+    "object_type": "software",
+    "evidence": "In 1956 ... Arthur L. Samuel of IBM's Poughkeepsie, New York, laboratory programmed an IBM 704 not merely to play checkers but \"learn\" from its own experience.",
+    "source_title": "IBM",
+    "source_url": "https://en.wikipedia.org/wiki/IBM"
+  },
+  {
+    "subject": "Amazon",
+    "predicate": "FOUNDED_BY",
+    "object": "Jeff Bezos",
+    "subject_type": "company",
+    "object_type": "person",
+    "evidence": "Founded in 1994 by Jeff Bezos",
+    "source_title": "Amazon (company)",
+    "source_url": "https://en.wikipedia.org/wiki/Amazon_(company)"
+  },
+  {
+    "subject": "Amazon",
+    "predicate": "FOUNDED_IN",
+    "object": "1994",
+    "subject_type": "company",
+    "object_type": "year",
+    "evidence": "Founded in 1994 by Jeff Bezos",
+    "source_title": "Amazon (company)",
+    "source_url": "https://en.wikipedia.org/wiki/Amazon_(company)"
+  },
+  {
+    "subject": "Amazon",
+    "predicate": "FOUNDED_IN",
+    "object": "Bellevue, Washington",
+    "subject_type": "company",
+    "object_type": "location",
+    "evidence": "Amazon was founded as \"Cadabra\" by Jeff Bezos, after he relocated from New York City to Bellevue, Washington",
+    "source_title": "Amazon (company)",
+    "source_url": "https://en.wikipedia.org/wiki/Amazon_(company)"
+  },
+  {
+    "subject": "Amazon",
+    "predicate": "CREATED",
+    "object": "Amazon Web Services (AWS)",
+    "subject_type": "company",
+    "object_type": "company",
+    "evidence": "In 2002, the company launched Amazon Web Services (AWS)",
+    "source_title": "Amazon (company)",
+    "source_url": "https://en.wikipedia.org/wiki/Amazon_(company)"
+  },
+  {
+    "subject": "Amazon",
+    "predicate": "CREATED",
+    "object": "Fulfillment by Amazon",
+    "subject_type": "company",
+    "object_type": "service",
+    "evidence": "In 2006, Amazon launched the Fulfillment by Amazon program",
+    "source_title": "Amazon (company)",
+    "source_url": "https://en.wikipedia.org/wiki/Amazon_(company)"
+  },
+  {
+    "subject": "Whole Foods Market",
+    "predicate": "ACQUIRED_BY",
+    "object": "Amazon",
+    "subject_type": "company",
+    "object_type": "company",
+    "evidence": "Its acquisition of Whole Foods in August 2017 for US$13.4 billion",
+    "source_title": "Amazon (company)",
+    "source_url": "https://en.wikipedia.org/wiki/Amazon_(company)"
+  },
+  {
+    "subject": "Metro-Goldwyn-Mayer (MGM)",
+    "predicate": "ACQUIRED_BY",
+    "object": "Amazon",
+    "subject_type": "company",
+    "object_type": "company",
+    "evidence": "including the Metro-Goldwyn-Mayer studio it acquired in March 2022",
+    "source_title": "Amazon (company)",
+    "source_url": "https://en.wikipedia.org/wiki/Amazon_(company)"
+  },
+  {
+    "subject": "Amazon Web Services (AWS)",
+    "predicate": "SUBSIDIARY_OF",
+    "object": "Amazon",
+    "subject_type": "company",
+    "object_type": "company",
+    "evidence": "The company has multiple subsidiaries, including Amazon Web Services (AWS), providing cloud computing",
+    "source_title": "Amazon (company)",
+    "source_url": "https://en.wikipedia.org/wiki/Amazon_(company)"
+  },
+  {
+    "subject": "Zoox",
+    "predicate": "SUBSIDIARY_OF",
+    "object": "Amazon",
+    "subject_type": "company",
+    "object_type": "company",
+    "evidence": "The company has multiple subsidiaries, including Zoox, a self-driving car division",
+    "source_title": "Amazon (company)",
+    "source_url": "https://en.wikipedia.org/wiki/Amazon_(company)"
+  },
+  {
+    "subject": "Kuiper Systems",
+    "predicate": "SUBSIDIARY_OF",
+    "object": "Amazon",
+    "subject_type": "company",
+    "object_type": "company",
+    "evidence": "The company has multiple subsidiaries, including ... Kuiper Systems, a satellite Internet provider",
+    "source_title": "Amazon (company)",
+    "source_url": "https://en.wikipedia.org/wiki/Amazon_(company)"
+  },
+  {
+    "subject": "Amazon",
+    "predicate": "DEVELOPS",
+    "object": "Kindle e-readers",
+    "subject_type": "company",
+    "object_type": "product",
+    "evidence": "Amazon also produces consumer electronics—most notably, Kindle e-readers",
+    "source_title": "Amazon (company)",
+    "source_url": "https://en.wikipedia.org/wiki/Amazon_(company)"
+  },
+  {
+    "subject": "Andy Jassy",
+    "predicate": "CEO_OF",
+    "object": "Amazon",
+    "subject_type": "person",
+    "object_type": "company",
+    "evidence": "The transition officially took place on July 5, 2021, with ... Andy Jassy replacing him as CEO.",
+    "source_title": "Amazon (company)",
+    "source_url": "https://en.wikipedia.org/wiki/Amazon_(company)"
+  },
+  {
+    "subject": "Amazon",
+    "predicate": "INVESTED_IN",
+    "object": "Saks' acquisition of Neiman Marcus (US$475 million)",
+    "subject_type": "company",
+    "object_type": "deal",
+    "evidence": "Amazon invested $475 million into Saks’ acquisition of Neiman Marcus",
+    "source_title": "Amazon (company)",
+    "source_url": "https://en.wikipedia.org/wiki/Amazon_(company)"
+  },
+  {
+    "subject": "Amazon",
+    "predicate": "ENTERED_TALKS_WITH",
+    "object": "OpenAI",
+    "subject_type": "company",
+    "object_type": "company",
+    "evidence": "In January 2026, Amazon entered talks with OpenAI to invest up to $50 billion.",
+    "source_title": "Amazon (company)",
+    "source_url": "https://en.wikipedia.org/wiki/Amazon_(company)"
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "FOUNDED_BY",
+    "object": "Steve Jobs",
+    "subject_type": "Company",
+    "object_type": "Person",
+    "evidence": "Founded in 1976 as Apple Computer Company by Steve Jobs, Steve Wozniak and Ronald Wayne",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "FOUNDED_BY",
+    "object": "Steve Wozniak",
+    "subject_type": "Company",
+    "object_type": "Person",
+    "evidence": "Founded in 1976 as Apple Computer Company by Steve Jobs, Steve Wozniak and Ronald Wayne",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "FOUNDED_BY",
+    "object": "Ronald Wayne",
+    "subject_type": "Company",
+    "object_type": "Person",
+    "evidence": "Founded in 1976 as Apple Computer Company by Steve Jobs, Steve Wozniak and Ronald Wayne",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "FOUNDED_IN",
+    "object": "1976",
+    "subject_type": "Company",
+    "object_type": "Date",
+    "evidence": "Founded in 1976 as Apple Computer Company",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "HEADQUARTERED_IN",
+    "object": "Cupertino, California",
+    "subject_type": "Company",
+    "object_type": "Location",
+    "evidence": "Apple Inc. is an American multinational technology company headquartered in Cupertino, California, in Silicon Valley",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+  {
+    "subject": "Mike Markkula",
+    "predicate": "INVESTED_IN",
+    "object": "Apple Inc.",
+    "subject_type": "Person",
+    "object_type": "Company",
+    "evidence": "Multimillionaire Mike Markkula provided essential business expertise and funding of $250,000 ... during the incorporation of Apple",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+  {
+    "subject": "NeXT",
+    "predicate": "ACQUIRED_BY",
+    "object": "Apple Inc.",
+    "subject_type": "Company",
+    "object_type": "Company",
+    "evidence": "To overhaul its market strategy, Apple acquired NeXT, bringing Jobs back to the company",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+  {
+    "subject": "Steve Wozniak",
+    "predicate": "CREATED",
+    "object": "Apple I",
+    "subject_type": "Person",
+    "object_type": "Product",
+    "evidence": "The company's first product was the Apple I, a computer designed and hand-built entirely by Wozniak",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+  {
+    "subject": "Steve Wozniak",
+    "predicate": "CREATED",
+    "object": "Apple II",
+    "subject_type": "Person",
+    "object_type": "Product",
+    "evidence": "The Apple II, also designed by Wozniak, was introduced on April 16, 1977",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+  {
+    "subject": "Steve Jobs",
+    "predicate": "CEO_OF",
+    "object": "Apple Inc.",
+    "subject_type": "Person",
+    "object_type": "Company",
+    "evidence": "Jobs resigned in 2011 for health reasons and died the same year; he was succeeded as CEO by Tim Cook",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+  {
+    "subject": "Tim Cook",
+    "predicate": "CEO_OF",
+    "object": "Apple Inc.",
+    "subject_type": "Person",
+    "object_type": "Company",
+    "evidence": "Jobs ... was succeeded as CEO by Tim Cook",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+  {
+    "subject": "John Ternus",
+    "predicate": "CEO_OF",
+    "object": "Apple Inc.",
+    "subject_type": "Person",
+    "object_type": "Company",
+    "evidence": "Tim Cook, who will be succeeded by John Ternus in 2026",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "DEVELOPS",
+    "object": "iPhone",
+    "subject_type": "Company",
+    "object_type": "Product",
+    "evidence": "Apple's product lineup includes portable and home hardware like the iPhone, iPad, Mac, Apple Watch, and AirPods",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  },
+  {
+    "subject": "Apple Inc.",
+    "predicate": "CREATED",
+    "object": "iTunes Store",
+    "subject_type": "Company",
+    "object_type": "Service",
+    "evidence": "Under his leadership, Apple returned to profitability by ... creating the iTunes Store",
+    "source_title": "Apple Inc.",
+    "source_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+  }
+]

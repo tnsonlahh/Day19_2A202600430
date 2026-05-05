@@ -1,0 +1,1473 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d5" for="edge" attr.name="source_url" attr.type="string" />
+  <key id="d4" for="edge" attr.name="source_title" attr.type="string" />
+  <key id="d3" for="edge" attr.name="evidence" attr.type="string" />
+  <key id="d2" for="edge" attr.name="predicate" attr.type="string" />
+  <key id="d1" for="node" attr.name="type" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="OpenAI">
+      <data key="d0">OpenAI</data>
+      <data key="d1">company</data>
+    </node>
+    <node id="San Francisco">
+      <data key="d0">San Francisco</data>
+      <data key="d1">City</data>
+    </node>
+    <node id="GPT family (generative pre-trained transformer) large language models">
+      <data key="d0">GPT family (generative pre-trained transformer) large language models</data>
+      <data key="d1">Product</data>
+    </node>
+    <node id="DALL·E series">
+      <data key="d0">DALL·E series</data>
+      <data key="d1">Product</data>
+    </node>
+    <node id="Sora series">
+      <data key="d0">Sora series</data>
+      <data key="d1">Product</data>
+    </node>
+    <node id="ChatGPT">
+      <data key="d0">ChatGPT</data>
+      <data key="d1">Product</data>
+    </node>
+    <node id="December 2015">
+      <data key="d0">December 2015</data>
+      <data key="d1">Date</data>
+    </node>
+    <node id="Elon Musk">
+      <data key="d0">Elon Musk</data>
+      <data key="d1">Person(s)</data>
+    </node>
+    <node id="Sam Altman">
+      <data key="d0">Sam Altman</data>
+      <data key="d1">Person</data>
+    </node>
+    <node id="Ilya Sutskever">
+      <data key="d0">Ilya Sutskever</data>
+      <data key="d1">Person(s)</data>
+    </node>
+    <node id="Greg Brockman">
+      <data key="d0">Greg Brockman</data>
+      <data key="d1">Person(s)</data>
+    </node>
+    <node id="Trevor Blackwell">
+      <data key="d0">Trevor Blackwell</data>
+      <data key="d1">Person(s)</data>
+    </node>
+    <node id="Vicki Cheung">
+      <data key="d0">Vicki Cheung</data>
+      <data key="d1">Person(s)</data>
+    </node>
+    <node id="Andrej Karpathy">
+      <data key="d0">Andrej Karpathy</data>
+      <data key="d1">Person(s)</data>
+    </node>
+    <node id="Durk Kingma">
+      <data key="d0">Durk Kingma</data>
+      <data key="d1">Person(s)</data>
+    </node>
+    <node id="John Schulman">
+      <data key="d0">John Schulman</data>
+      <data key="d1">Person(s)</data>
+    </node>
+    <node id="Pamela Vagata">
+      <data key="d0">Pamela Vagata</data>
+      <data key="d1">Person(s)</data>
+    </node>
+    <node id="Wojciech Zaremba">
+      <data key="d0">Wojciech Zaremba</data>
+      <data key="d1">Person(s)</data>
+    </node>
+    <node id="OpenAI, Inc.">
+      <data key="d0">OpenAI, Inc.</data>
+      <data key="d1">Organization</data>
+    </node>
+    <node id="OpenAI LP">
+      <data key="d0">OpenAI LP</data>
+      <data key="d1">Organization</data>
+    </node>
+    <node id="OpenAI Global, LLC">
+      <data key="d0">OpenAI Global, LLC</data>
+      <data key="d1">Organization</data>
+    </node>
+    <node id="Microsoft">
+      <data key="d0">Microsoft</data>
+      <data key="d1">Company</data>
+    </node>
+    <node id="OpenAI Foundation">
+      <data key="d0">OpenAI Foundation</data>
+      <data key="d1">Organization</data>
+    </node>
+    <node id="OpenAI Group PBC">
+      <data key="d0">OpenAI Group PBC</data>
+      <data key="d1">Organization</data>
+    </node>
+    <node id="Anthropic">
+      <data key="d0">Anthropic</data>
+      <data key="d1">Company</data>
+    </node>
+    <node id="2021">
+      <data key="d0">2021</data>
+      <data key="d1">Year</data>
+    </node>
+    <node id="Dario Amodei">
+      <data key="d0">Dario Amodei</data>
+      <data key="d1">Person</data>
+    </node>
+    <node id="Daniela Amodei">
+      <data key="d0">Daniela Amodei</data>
+      <data key="d1">Person</data>
+    </node>
+    <node id="Claude">
+      <data key="d0">Claude</data>
+      <data key="d1">Product</data>
+    </node>
+    <node id="US$380 billion">
+      <data key="d0">US$380 billion</data>
+      <data key="d1">Valuation</data>
+    </node>
+    <node id="Bun">
+      <data key="d0">Bun</data>
+      <data key="d1">Company</data>
+    </node>
+    <node id="Palantir">
+      <data key="d0">Palantir</data>
+      <data key="d1">Company</data>
+    </node>
+    <node id="Amazon Web Services">
+      <data key="d0">Amazon Web Services</data>
+      <data key="d1">company</data>
+    </node>
+    <node id="Amazon">
+      <data key="d0">Amazon</data>
+      <data key="d1">company</data>
+    </node>
+    <node id="Google">
+      <data key="d0">Google</data>
+      <data key="d1">COMPANY</data>
+    </node>
+    <node id="Public benefit corporation">
+      <data key="d0">Public benefit corporation</data>
+      <data key="d1">LegalStructure</data>
+    </node>
+    <node id="DeepMind Technologies Limited">
+      <data key="d0">DeepMind Technologies Limited</data>
+      <data key="d1">COMPANY</data>
+    </node>
+    <node id="United Kingdom">
+      <data key="d0">United Kingdom</data>
+      <data key="d1">LOCATION</data>
+    </node>
+    <node id="Demis Hassabis">
+      <data key="d0">Demis Hassabis</data>
+      <data key="d1">PERSON</data>
+    </node>
+    <node id="Shane Legg">
+      <data key="d0">Shane Legg</data>
+      <data key="d1">PERSON</data>
+    </node>
+    <node id="Mustafa Suleyman">
+      <data key="d0">Mustafa Suleyman</data>
+      <data key="d1">PERSON</data>
+    </node>
+    <node id="Alphabet Inc.">
+      <data key="d0">Alphabet Inc.</data>
+      <data key="d1">Organization</data>
+    </node>
+    <node id="Google Brain">
+      <data key="d0">Google Brain</data>
+      <data key="d1">ORGANIZATION</data>
+    </node>
+    <node id="London">
+      <data key="d0">London</data>
+      <data key="d1">LOCATION</data>
+    </node>
+    <node id="United States; Canada; France; Germany; Switzerland">
+      <data key="d0">United States; Canada; France; Germany; Switzerland</data>
+      <data key="d1">MULTIPLE_LOCATIONS</data>
+    </node>
+    <node id="AlphaGo">
+      <data key="d0">AlphaGo</data>
+      <data key="d1">TECHNOLOGY</data>
+    </node>
+    <node id="AlphaZero">
+      <data key="d0">AlphaZero</data>
+      <data key="d1">TECHNOLOGY</data>
+    </node>
+    <node id="MuZero">
+      <data key="d0">MuZero</data>
+      <data key="d1">TECHNOLOGY</data>
+    </node>
+    <node id="AlphaFold">
+      <data key="d0">AlphaFold</data>
+      <data key="d1">TECHNOLOGY</data>
+    </node>
+    <node id="Gemini; Imagen; Veo; Lyria">
+      <data key="d0">Gemini; Imagen; Veo; Lyria</data>
+      <data key="d1">PRODUCTS</data>
+    </node>
+    <node id="Founders Fund">
+      <data key="d0">Founders Fund</data>
+      <data key="d1">INVESTOR</data>
+    </node>
+    <node id="Google LLC">
+      <data key="d0">Google LLC</data>
+      <data key="d1">Organization</data>
+    </node>
+    <node id="1998">
+      <data key="d0">1998</data>
+      <data key="d1">Year</data>
+    </node>
+    <node id="Larry Page">
+      <data key="d0">Larry Page</data>
+      <data key="d1">Person</data>
+    </node>
+    <node id="Sergey Brin">
+      <data key="d0">Sergey Brin</data>
+      <data key="d1">Person</data>
+    </node>
+    <node id="Sundar Pichai">
+      <data key="d0">Sundar Pichai</data>
+      <data key="d1">Person</data>
+    </node>
+    <node id="PageRank">
+      <data key="d0">PageRank</data>
+      <data key="d1">Algorithm</data>
+    </node>
+    <node id="Andy Bechtolsheim">
+      <data key="d0">Andy Bechtolsheim</data>
+      <data key="d1">Person</data>
+    </node>
+    <node id="Kleiner Perkins">
+      <data key="d0">Kleiner Perkins</data>
+      <data key="d1">Organization</data>
+    </node>
+    <node id="Sequoia Capital">
+      <data key="d0">Sequoia Capital</data>
+      <data key="d1">Organization</data>
+    </node>
+    <node id="Craig Silverstein">
+      <data key="d0">Craig Silverstein</data>
+      <data key="d1">Person</data>
+    </node>
+    <node id="TensorFlow">
+      <data key="d0">TensorFlow</data>
+      <data key="d1">Software</data>
+    </node>
+    <node id="Android">
+      <data key="d0">Android</data>
+      <data key="d1">Operating system</data>
+    </node>
+    <node id="Redmond, Washington">
+      <data key="d0">Redmond, Washington</data>
+      <data key="d1">Location</data>
+    </node>
+    <node id="Bill Gates">
+      <data key="d0">Bill Gates</data>
+      <data key="d1">Person</data>
+    </node>
+    <node id="Paul Allen">
+      <data key="d0">Paul Allen</data>
+      <data key="d1">Person</data>
+    </node>
+    <node id="April 4, 1975">
+      <data key="d0">April 4, 1975</data>
+      <data key="d1">Date</data>
+    </node>
+    <node id="Steve Ballmer">
+      <data key="d0">Steve Ballmer</data>
+      <data key="d1">Person</data>
+    </node>
+    <node id="Satya Nadella">
+      <data key="d0">Satya Nadella</data>
+      <data key="d1">Person</data>
+    </node>
+    <node id="Windows">
+      <data key="d0">Windows</data>
+      <data key="d1">Software Product</data>
+    </node>
+    <node id="Microsoft Office">
+      <data key="d0">Microsoft Office</data>
+      <data key="d1">Software Suite</data>
+    </node>
+    <node id="Azure">
+      <data key="d0">Azure</data>
+      <data key="d1">Cloud Platform</data>
+    </node>
+    <node id="Xbox">
+      <data key="d0">Xbox</data>
+      <data key="d1">Product Line</data>
+    </node>
+    <node id="LinkedIn">
+      <data key="d0">LinkedIn</data>
+      <data key="d1">Company</data>
+    </node>
+    <node id="Activision Blizzard">
+      <data key="d0">Activision Blizzard</data>
+      <data key="d1">Company</data>
+    </node>
+    <node id="Microsoft Gaming division">
+      <data key="d0">Microsoft Gaming division</data>
+      <data key="d1">OrganizationUnit</data>
+    </node>
+    <node id="Meta Platforms, Inc.">
+      <data key="d0">Meta Platforms, Inc.</data>
+      <data key="d1">Company</data>
+    </node>
+    <node id="Menlo Park, California">
+      <data key="d0">Menlo Park, California</data>
+      <data key="d1">Place</data>
+    </node>
+    <node id="Facebook">
+      <data key="d0">Facebook</data>
+      <data key="d1">Platform</data>
+    </node>
+    <node id="Instagram">
+      <data key="d0">Instagram</data>
+      <data key="d1">Platform</data>
+    </node>
+    <node id="WhatsApp">
+      <data key="d0">WhatsApp</data>
+      <data key="d1">Platform</data>
+    </node>
+    <node id="Messenger">
+      <data key="d0">Messenger</data>
+      <data key="d1">Platform</data>
+    </node>
+    <node id="TheFacebook, Inc.">
+      <data key="d0">TheFacebook, Inc.</data>
+      <data key="d1">Name</data>
+    </node>
+    <node id="2004">
+      <data key="d0">2004</data>
+      <data key="d1">Year</data>
+    </node>
+    <node id="Facebook, Inc.">
+      <data key="d0">Facebook, Inc.</data>
+      <data key="d1">Company</data>
+    </node>
+    <node id="97.8%">
+      <data key="d0">97.8%</data>
+      <data key="d1">Percentage</data>
+    </node>
+    <node id="2012-01-01">
+      <data key="d0">2012-01-01</data>
+      <data key="d1">Date</data>
+    </node>
+    <node id="$16 billion">
+      <data key="d0">$16 billion</data>
+      <data key="d1">Amount</data>
+    </node>
+    <node id="31st on the Forbes Global 2000">
+      <data key="d0">31st on the Forbes Global 2000</data>
+      <data key="d1">Rank</data>
+    </node>
+    <node id="US$35.3 billion">
+      <data key="d0">US$35.3 billion</data>
+      <data key="d1">Amount</data>
+    </node>
+    <node id="Nvidia">
+      <data key="d0">Nvidia</data>
+      <data key="d1">Company</data>
+    </node>
+    <node id="Santa Clara, California">
+      <data key="d0">Santa Clara, California</data>
+      <data key="d1">Location</data>
+    </node>
+    <node id="April 5, 1993">
+      <data key="d0">April 5, 1993</data>
+      <data key="d1">Date</data>
+    </node>
+    <node id="Jensen Huang">
+      <data key="d0">Jensen Huang</data>
+      <data key="d1">Person</data>
+    </node>
+    <node id="Chris Malachowsky">
+      <data key="d0">Chris Malachowsky</data>
+      <data key="d1">Person</data>
+    </node>
+    <node id="Curtis Priem">
+      <data key="d0">Curtis Priem</data>
+      <data key="d1">Person</data>
+    </node>
+    <node id="Graphics Processing Units">
+      <data key="d0">Graphics Processing Units</data>
+      <data key="d1">Product</data>
+    </node>
+    <node id="CUDA">
+      <data key="d0">CUDA</data>
+      <data key="d1">Software</data>
+    </node>
+    <node id="TOP500 supercomputers">
+      <data key="d0">TOP500 supercomputers</data>
+      <data key="d1">SupercomputerIndex</data>
+    </node>
+    <node id="92% of the discrete desktop and laptop GPU market">
+      <data key="d0">92% of the discrete desktop and laptop GPU market</data>
+      <data key="d1">Market</data>
+    </node>
+    <node id="3dfx">
+      <data key="d0">3dfx</data>
+      <data key="d1">Company</data>
+    </node>
+    <node id="Sega">
+      <data key="d0">Sega</data>
+      <data key="d1">Company</data>
+    </node>
+    <node id="GeForce Now">
+      <data key="d0">GeForce Now</data>
+      <data key="d1">Service</data>
+    </node>
+    <node id="International Business Machines Corporation">
+      <data key="d0">International Business Machines Corporation</data>
+      <data key="d1">company</data>
+    </node>
+    <node id="Armonk, New York">
+      <data key="d0">Armonk, New York</data>
+      <data key="d1">place</data>
+    </node>
+    <node id="Computing-Tabulating-Recording Company">
+      <data key="d0">Computing-Tabulating-Recording Company</data>
+      <data key="d1">company</data>
+    </node>
+    <node id="Charles Ranlett Flint">
+      <data key="d0">Charles Ranlett Flint</data>
+      <data key="d1">person</data>
+    </node>
+    <node id="1911-06-16">
+      <data key="d0">1911-06-16</data>
+      <data key="d1">date</data>
+    </node>
+    <node id="International Business Machines">
+      <data key="d0">International Business Machines</data>
+      <data key="d1">company</data>
+    </node>
+    <node id="Deutsche Hollerith Maschinen GmbH">
+      <data key="d0">Deutsche Hollerith Maschinen GmbH</data>
+      <data key="d1">company</data>
+    </node>
+    <node id="IBM System/360">
+      <data key="d0">IBM System/360</data>
+      <data key="d1">product</data>
+    </node>
+    <node id="hard disk drive">
+      <data key="d0">hard disk drive</data>
+      <data key="d1">invention</data>
+    </node>
+    <node id="IBM microcomputer division">
+      <data key="d0">IBM microcomputer division</data>
+      <data key="d1">business_unit</data>
+    </node>
+    <node id="Lenovo">
+      <data key="d0">Lenovo</data>
+      <data key="d1">company</data>
+    </node>
+    <node id="Thomas J. Watson Sr.">
+      <data key="d0">Thomas J. Watson Sr.</data>
+      <data key="d1">person</data>
+    </node>
+    <node id="quantum computing">
+      <data key="d0">quantum computing</data>
+      <data key="d1">research_area</data>
+    </node>
+    <node id="Forrest Parry">
+      <data key="d0">Forrest Parry</data>
+      <data key="d1">person</data>
+    </node>
+    <node id="magnetic stripe card">
+      <data key="d0">magnetic stripe card</data>
+      <data key="d1">invention</data>
+    </node>
+    <node id="Arthur L. Samuel">
+      <data key="d0">Arthur L. Samuel</data>
+      <data key="d1">person</data>
+    </node>
+    <node id="machine-learning checkers program on an IBM 704">
+      <data key="d0">machine-learning checkers program on an IBM 704</data>
+      <data key="d1">software</data>
+    </node>
+    <node id="Jeff Bezos">
+      <data key="d0">Jeff Bezos</data>
+      <data key="d1">person</data>
+    </node>
+    <node id="1994">
+      <data key="d0">1994</data>
+      <data key="d1">year</data>
+    </node>
+    <node id="Bellevue, Washington">
+      <data key="d0">Bellevue, Washington</data>
+      <data key="d1">location</data>
+    </node>
+    <node id="Fulfillment by Amazon">
+      <data key="d0">Fulfillment by Amazon</data>
+      <data key="d1">service</data>
+    </node>
+    <node id="Whole Foods Market">
+      <data key="d0">Whole Foods Market</data>
+      <data key="d1">company</data>
+    </node>
+    <node id="Metro-Goldwyn-Mayer">
+      <data key="d0">Metro-Goldwyn-Mayer</data>
+      <data key="d1">company</data>
+    </node>
+    <node id="Zoox">
+      <data key="d0">Zoox</data>
+      <data key="d1">company</data>
+    </node>
+    <node id="Kuiper Systems">
+      <data key="d0">Kuiper Systems</data>
+      <data key="d1">company</data>
+    </node>
+    <node id="Kindle e-readers">
+      <data key="d0">Kindle e-readers</data>
+      <data key="d1">product</data>
+    </node>
+    <node id="Andy Jassy">
+      <data key="d0">Andy Jassy</data>
+      <data key="d1">person</data>
+    </node>
+    <node id="Saks' acquisition of Neiman Marcus">
+      <data key="d0">Saks' acquisition of Neiman Marcus</data>
+      <data key="d1">deal</data>
+    </node>
+    <node id="Apple Inc.">
+      <data key="d0">Apple Inc.</data>
+      <data key="d1">Company</data>
+    </node>
+    <node id="Steve Jobs">
+      <data key="d0">Steve Jobs</data>
+      <data key="d1">Person</data>
+    </node>
+    <node id="Steve Wozniak">
+      <data key="d0">Steve Wozniak</data>
+      <data key="d1">Person</data>
+    </node>
+    <node id="Ronald Wayne">
+      <data key="d0">Ronald Wayne</data>
+      <data key="d1">Person</data>
+    </node>
+    <node id="1976">
+      <data key="d0">1976</data>
+      <data key="d1">Date</data>
+    </node>
+    <node id="Cupertino, California">
+      <data key="d0">Cupertino, California</data>
+      <data key="d1">Location</data>
+    </node>
+    <node id="Mike Markkula">
+      <data key="d0">Mike Markkula</data>
+      <data key="d1">Person</data>
+    </node>
+    <node id="NeXT">
+      <data key="d0">NeXT</data>
+      <data key="d1">Company</data>
+    </node>
+    <node id="Apple I">
+      <data key="d0">Apple I</data>
+      <data key="d1">Product</data>
+    </node>
+    <node id="Apple II">
+      <data key="d0">Apple II</data>
+      <data key="d1">Product</data>
+    </node>
+    <node id="Tim Cook">
+      <data key="d0">Tim Cook</data>
+      <data key="d1">Person</data>
+    </node>
+    <node id="John Ternus">
+      <data key="d0">John Ternus</data>
+      <data key="d1">Person</data>
+    </node>
+    <node id="iPhone">
+      <data key="d0">iPhone</data>
+      <data key="d1">Product</data>
+    </node>
+    <node id="iTunes Store">
+      <data key="d0">iTunes Store</data>
+      <data key="d1">Service</data>
+    </node>
+    <edge source="OpenAI" target="San Francisco" id="0">
+      <data key="d2">HEADQUARTERED_IN</data>
+      <data key="d3">"headquartered in San Francisco."</data>
+      <data key="d4">OpenAI</data>
+      <data key="d5">https://en.wikipedia.org/wiki/OpenAI</data>
+    </edge>
+    <edge source="OpenAI" target="GPT family (generative pre-trained transformer) large language models" id="0">
+      <data key="d2">DEVELOPS</data>
+      <data key="d3">"OpenAI developed the generative pre-trained transformer (GPT) family of large language models"</data>
+      <data key="d4">OpenAI</data>
+      <data key="d5">https://en.wikipedia.org/wiki/OpenAI</data>
+    </edge>
+    <edge source="OpenAI" target="DALL·E series" id="0">
+      <data key="d2">DEVELOPS</data>
+      <data key="d3">"OpenAI developed ... the DALL-E series of text-to-image models"</data>
+      <data key="d4">OpenAI</data>
+      <data key="d5">https://en.wikipedia.org/wiki/OpenAI</data>
+    </edge>
+    <edge source="OpenAI" target="Sora series" id="0">
+      <data key="d2">DEVELOPS</data>
+      <data key="d3">"OpenAI developed ... the Sora series of text-to-video models"</data>
+      <data key="d4">OpenAI</data>
+      <data key="d5">https://en.wikipedia.org/wiki/OpenAI</data>
+    </edge>
+    <edge source="OpenAI" target="ChatGPT" id="0">
+      <data key="d2">CREATED</data>
+      <data key="d3">"Its release of ChatGPT in November 2022"</data>
+      <data key="d4">OpenAI</data>
+      <data key="d5">https://en.wikipedia.org/wiki/OpenAI</data>
+    </edge>
+    <edge source="OpenAI" target="December 2015" id="0">
+      <data key="d2">FOUNDED_IN</data>
+      <data key="d3">"In December 2015, OpenAI was founded as the nonprofit organization OpenAI, Inc."</data>
+      <data key="d4">OpenAI</data>
+      <data key="d5">https://en.wikipedia.org/wiki/OpenAI</data>
+    </edge>
+    <edge source="OpenAI" target="Elon Musk" id="0">
+      <data key="d2">FOUNDED_BY</data>
+      <data key="d3">"founded ... by Elon Musk, Sam Altman, Ilya Sutskever, Greg Brockman, Trevor Blackwell, Vicki Cheung, Andrej Karpathy, Durk Kingma, John Schulman, Pamela Vagata, and Wojciech Zaremba"</data>
+      <data key="d4">OpenAI</data>
+      <data key="d5">https://en.wikipedia.org/wiki/OpenAI</data>
+    </edge>
+    <edge source="OpenAI" target="Sam Altman" id="0">
+      <data key="d2">FOUNDED_BY</data>
+      <data key="d3">"founded ... by Elon Musk, Sam Altman, Ilya Sutskever, Greg Brockman, Trevor Blackwell, Vicki Cheung, Andrej Karpathy, Durk Kingma, John Schulman, Pamela Vagata, and Wojciech Zaremba"</data>
+      <data key="d4">OpenAI</data>
+      <data key="d5">https://en.wikipedia.org/wiki/OpenAI</data>
+    </edge>
+    <edge source="OpenAI" target="Ilya Sutskever" id="0">
+      <data key="d2">FOUNDED_BY</data>
+      <data key="d3">"founded ... by Elon Musk, Sam Altman, Ilya Sutskever, Greg Brockman, Trevor Blackwell, Vicki Cheung, Andrej Karpathy, Durk Kingma, John Schulman, Pamela Vagata, and Wojciech Zaremba"</data>
+      <data key="d4">OpenAI</data>
+      <data key="d5">https://en.wikipedia.org/wiki/OpenAI</data>
+    </edge>
+    <edge source="OpenAI" target="Greg Brockman" id="0">
+      <data key="d2">FOUNDED_BY</data>
+      <data key="d3">"founded ... by Elon Musk, Sam Altman, Ilya Sutskever, Greg Brockman, Trevor Blackwell, Vicki Cheung, Andrej Karpathy, Durk Kingma, John Schulman, Pamela Vagata, and Wojciech Zaremba"</data>
+      <data key="d4">OpenAI</data>
+      <data key="d5">https://en.wikipedia.org/wiki/OpenAI</data>
+    </edge>
+    <edge source="OpenAI" target="Trevor Blackwell" id="0">
+      <data key="d2">FOUNDED_BY</data>
+      <data key="d3">"founded ... by Elon Musk, Sam Altman, Ilya Sutskever, Greg Brockman, Trevor Blackwell, Vicki Cheung, Andrej Karpathy, Durk Kingma, John Schulman, Pamela Vagata, and Wojciech Zaremba"</data>
+      <data key="d4">OpenAI</data>
+      <data key="d5">https://en.wikipedia.org/wiki/OpenAI</data>
+    </edge>
+    <edge source="OpenAI" target="Vicki Cheung" id="0">
+      <data key="d2">FOUNDED_BY</data>
+      <data key="d3">"founded ... by Elon Musk, Sam Altman, Ilya Sutskever, Greg Brockman, Trevor Blackwell, Vicki Cheung, Andrej Karpathy, Durk Kingma, John Schulman, Pamela Vagata, and Wojciech Zaremba"</data>
+      <data key="d4">OpenAI</data>
+      <data key="d5">https://en.wikipedia.org/wiki/OpenAI</data>
+    </edge>
+    <edge source="OpenAI" target="Andrej Karpathy" id="0">
+      <data key="d2">FOUNDED_BY</data>
+      <data key="d3">"founded ... by Elon Musk, Sam Altman, Ilya Sutskever, Greg Brockman, Trevor Blackwell, Vicki Cheung, Andrej Karpathy, Durk Kingma, John Schulman, Pamela Vagata, and Wojciech Zaremba"</data>
+      <data key="d4">OpenAI</data>
+      <data key="d5">https://en.wikipedia.org/wiki/OpenAI</data>
+    </edge>
+    <edge source="OpenAI" target="Durk Kingma" id="0">
+      <data key="d2">FOUNDED_BY</data>
+      <data key="d3">"founded ... by Elon Musk, Sam Altman, Ilya Sutskever, Greg Brockman, Trevor Blackwell, Vicki Cheung, Andrej Karpathy, Durk Kingma, John Schulman, Pamela Vagata, and Wojciech Zaremba"</data>
+      <data key="d4">OpenAI</data>
+      <data key="d5">https://en.wikipedia.org/wiki/OpenAI</data>
+    </edge>
+    <edge source="OpenAI" target="John Schulman" id="0">
+      <data key="d2">FOUNDED_BY</data>
+      <data key="d3">"founded ... by Elon Musk, Sam Altman, Ilya Sutskever, Greg Brockman, Trevor Blackwell, Vicki Cheung, Andrej Karpathy, Durk Kingma, John Schulman, Pamela Vagata, and Wojciech Zaremba"</data>
+      <data key="d4">OpenAI</data>
+      <data key="d5">https://en.wikipedia.org/wiki/OpenAI</data>
+    </edge>
+    <edge source="OpenAI" target="Pamela Vagata" id="0">
+      <data key="d2">FOUNDED_BY</data>
+      <data key="d3">"founded ... by Elon Musk, Sam Altman, Ilya Sutskever, Greg Brockman, Trevor Blackwell, Vicki Cheung, Andrej Karpathy, Durk Kingma, John Schulman, Pamela Vagata, and Wojciech Zaremba"</data>
+      <data key="d4">OpenAI</data>
+      <data key="d5">https://en.wikipedia.org/wiki/OpenAI</data>
+    </edge>
+    <edge source="OpenAI" target="Wojciech Zaremba" id="0">
+      <data key="d2">FOUNDED_BY</data>
+      <data key="d3">"founded ... by Elon Musk, Sam Altman, Ilya Sutskever, Greg Brockman, Trevor Blackwell, Vicki Cheung, Andrej Karpathy, Durk Kingma, John Schulman, Pamela Vagata, and Wojciech Zaremba"</data>
+      <data key="d4">OpenAI</data>
+      <data key="d5">https://en.wikipedia.org/wiki/OpenAI</data>
+    </edge>
+    <edge source="Sam Altman" target="OpenAI" id="0">
+      <data key="d2">CEO_OF</data>
+      <data key="d3">"OpenAI's board removed Sam Altman as CEO... but reinstated him five days later"</data>
+      <data key="d4">OpenAI</data>
+      <data key="d5">https://en.wikipedia.org/wiki/OpenAI</data>
+    </edge>
+    <edge source="OpenAI, Inc." target="OpenAI LP" id="0">
+      <data key="d2">CREATED</data>
+      <data key="d3">"OpenAI formed three subsidiaries: the holding company OpenAI LP..."</data>
+      <data key="d4">OpenAI</data>
+      <data key="d5">https://en.wikipedia.org/wiki/OpenAI</data>
+    </edge>
+    <edge source="OpenAI, Inc." target="OpenAI Global, LLC" id="0">
+      <data key="d2">CREATED</data>
+      <data key="d3">"OpenAI formed three subsidiaries: ... and the capped for-profit company OpenAI Global, LLC."</data>
+      <data key="d4">OpenAI</data>
+      <data key="d5">https://en.wikipedia.org/wiki/OpenAI</data>
+    </edge>
+    <edge source="Microsoft" target="OpenAI LP" id="0">
+      <data key="d2">INVESTED_IN</data>
+      <data key="d3">"Microsoft subsequently invested $1 billion in OpenAI LP"</data>
+      <data key="d4">OpenAI</data>
+      <data key="d5">https://en.wikipedia.org/wiki/OpenAI</data>
+    </edge>
+    <edge source="Microsoft" target="OpenAI" id="0">
+      <data key="d2">INVESTED_IN</data>
+      <data key="d3">"Microsoft previously invested over $13 billion into OpenAI"</data>
+      <data key="d4">OpenAI</data>
+      <data key="d5">https://en.wikipedia.org/wiki/OpenAI</data>
+    </edge>
+    <edge source="Microsoft" target="OpenAI" id="1">
+      <data key="d2">PARTNERED_WITH</data>
+      <data key="d3">"Microsoft... provides Azure cloud computing resources."</data>
+      <data key="d4">OpenAI</data>
+      <data key="d5">https://en.wikipedia.org/wiki/OpenAI</data>
+    </edge>
+    <edge source="Microsoft" target="OpenAI Group PBC" id="0">
+      <data key="d2">INVESTED_IN</data>
+      <data key="d3">"Microsoft holds a 27% stake"</data>
+      <data key="d4">OpenAI</data>
+      <data key="d5">https://en.wikipedia.org/wiki/OpenAI</data>
+    </edge>
+    <edge source="Microsoft" target="Redmond, Washington" id="0">
+      <data key="d2">HEADQUARTERED_IN</data>
+      <data key="d3">Microsoft Corporation is an American multinational technology company headquartered in Redmond, Washington.</data>
+      <data key="d4">Microsoft</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Microsoft</data>
+    </edge>
+    <edge source="Microsoft" target="Bill Gates" id="0">
+      <data key="d2">FOUNDED_BY</data>
+      <data key="d3">Founded in 1975 by Bill Gates and Paul Allen to market BASIC interpreters for the Altair 8800,</data>
+      <data key="d4">Microsoft</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Microsoft</data>
+    </edge>
+    <edge source="Microsoft" target="Paul Allen" id="0">
+      <data key="d2">FOUNDED_BY</data>
+      <data key="d3">Founded in 1975 by Bill Gates and Paul Allen to market BASIC interpreters for the Altair 8800,</data>
+      <data key="d4">Microsoft</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Microsoft</data>
+    </edge>
+    <edge source="Microsoft" target="April 4, 1975" id="0">
+      <data key="d2">FOUNDED_IN</data>
+      <data key="d3">Gates and Allen established Microsoft on April 4, 1975, with Gates as CEO,</data>
+      <data key="d4">Microsoft</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Microsoft</data>
+    </edge>
+    <edge source="Microsoft" target="Windows" id="0">
+      <data key="d2">DEVELOPS</data>
+      <data key="d3">Its best-known software products are the Windows line of operating systems</data>
+      <data key="d4">Microsoft</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Microsoft</data>
+    </edge>
+    <edge source="Microsoft" target="Microsoft Office" id="0">
+      <data key="d2">DEVELOPS</data>
+      <data key="d3">Its best-known software products are the Windows line of operating systems and the Microsoft Office and Microsoft 365 suite of productivity applications</data>
+      <data key="d4">Microsoft</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Microsoft</data>
+    </edge>
+    <edge source="Microsoft" target="Azure" id="0">
+      <data key="d2">DEVELOPS</data>
+      <data key="d3">In the enterprise and development fields, Microsoft most notably provides the Azure cloud computing platform</data>
+      <data key="d4">Microsoft</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Microsoft</data>
+    </edge>
+    <edge source="Microsoft" target="Xbox" id="0">
+      <data key="d2">DEVELOPS</data>
+      <data key="d3">Its flagship hardware products are the Surface lineup of PCs and the Xbox brand of video game consoles</data>
+      <data key="d4">Microsoft</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Microsoft</data>
+    </edge>
+    <edge source="Microsoft" target="Microsoft Gaming division" id="0">
+      <data key="d2">CREATED</data>
+      <data key="d3">Under his direction, the company has expanded its video gaming business to support the Xbox brand, establishing the Microsoft Gaming division in 2022</data>
+      <data key="d4">Microsoft</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Microsoft</data>
+    </edge>
+    <edge source="OpenAI Foundation" target="OpenAI Group PBC" id="0">
+      <data key="d2">INVESTED_IN</data>
+      <data key="d3">"The OpenAI Foundation holds a 26% stake in the PBC"</data>
+      <data key="d4">OpenAI</data>
+      <data key="d5">https://en.wikipedia.org/wiki/OpenAI</data>
+    </edge>
+    <edge source="Anthropic" target="San Francisco" id="0">
+      <data key="d2">HEADQUARTERED_IN</data>
+      <data key="d3">Anthropic is an American artificial intelligence (AI) company headquartered in San Francisco.</data>
+      <data key="d4">Anthropic</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Anthropic</data>
+    </edge>
+    <edge source="Anthropic" target="2021" id="0">
+      <data key="d2">FOUNDED_IN</data>
+      <data key="d3">Anthropic was founded in 2021 by seven former employees of OpenAI...</data>
+      <data key="d4">Anthropic</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Anthropic</data>
+    </edge>
+    <edge source="Anthropic" target="Dario Amodei" id="0">
+      <data key="d2">FOUNDED_BY</data>
+      <data key="d3">Anthropic was founded in 2021 by seven former employees of OpenAI, including siblings Daniela Amodei and Dario Amodei...</data>
+      <data key="d4">Anthropic</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Anthropic</data>
+    </edge>
+    <edge source="Anthropic" target="Daniela Amodei" id="0">
+      <data key="d2">FOUNDED_BY</data>
+      <data key="d3">Anthropic was founded in 2021 by seven former employees of OpenAI, including siblings Daniela Amodei and Dario Amodei...</data>
+      <data key="d4">Anthropic</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Anthropic</data>
+    </edge>
+    <edge source="Anthropic" target="Claude" id="0">
+      <data key="d2">DEVELOPS</data>
+      <data key="d3">It has developed a range of large language models (LLMs) named Claude and focuses on AI safety.</data>
+      <data key="d4">Anthropic</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Anthropic</data>
+    </edge>
+    <edge source="Anthropic" target="US$380 billion" id="0">
+      <data key="d2">VALUED_AT</data>
+      <data key="d3">The company is privately held and, as of February 2026, had an estimated value of $380 billion.</data>
+      <data key="d4">Anthropic</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Anthropic</data>
+    </edge>
+    <edge source="Anthropic" target="Bun" id="0">
+      <data key="d2">ACQUIRED</data>
+      <data key="d3">In December 2025, Anthropic acquired Bun to improve the speed and stability of Claude Code.</data>
+      <data key="d4">Anthropic</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Anthropic</data>
+    </edge>
+    <edge source="Anthropic" target="Palantir" id="0">
+      <data key="d2">PARTNERED_WITH</data>
+      <data key="d3">In November 2024, Anthropic partnered with Palantir and Amazon Web Services to provide the Claude model to U.S. intelligence and defense agencies.</data>
+      <data key="d4">Anthropic</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Anthropic</data>
+    </edge>
+    <edge source="Anthropic" target="Amazon Web Services" id="0">
+      <data key="d2">PARTNERED_WITH</data>
+      <data key="d3">As part of the deal, Anthropic uses Amazon Web Services (AWS) as its primary cloud provider and makes its AI models available to AWS customers.</data>
+      <data key="d4">Anthropic</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Anthropic</data>
+    </edge>
+    <edge source="Anthropic" target="Public benefit corporation" id="0">
+      <data key="d2">OPERATES_AS</data>
+      <data key="d3">Anthropic operates as a public benefit corporation.</data>
+      <data key="d4">Anthropic</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Anthropic</data>
+    </edge>
+    <edge source="Dario Amodei" target="Anthropic" id="0">
+      <data key="d2">CEO_OF</data>
+      <data key="d3">Anthropic was founded in 2021 by former members of OpenAI, including siblings Daniela Amodei and Dario Amodei, who are president and CEO, respectively.</data>
+      <data key="d4">Anthropic</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Anthropic</data>
+    </edge>
+    <edge source="Daniela Amodei" target="Anthropic" id="0">
+      <data key="d2">PRESIDENT_OF</data>
+      <data key="d3">Anthropic was founded in 2021 by former members of OpenAI, including siblings Daniela Amodei and Dario Amodei, who are president and CEO, respectively.</data>
+      <data key="d4">Anthropic</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Anthropic</data>
+    </edge>
+    <edge source="Amazon Web Services" target="Amazon" id="0">
+      <data key="d2">SUBSIDIARY_OF</data>
+      <data key="d3">The company has multiple subsidiaries, including Amazon Web Services (AWS), providing cloud computing</data>
+      <data key="d4">Amazon (company)</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Amazon_(company)</data>
+    </edge>
+    <edge source="Amazon" target="Anthropic" id="0">
+      <data key="d2">INVESTED_IN</data>
+      <data key="d3">Amazon became a minority stakeholder by initially investing $1.25 billion and planning a total investment of $4 billion... The remaining $2.75 billion was invested in March 2024. In November 2024, Amazon invested another $4 billion.</data>
+      <data key="d4">Anthropic</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Anthropic</data>
+    </edge>
+    <edge source="Amazon" target="Jeff Bezos" id="0">
+      <data key="d2">FOUNDED_BY</data>
+      <data key="d3">Founded in 1994 by Jeff Bezos</data>
+      <data key="d4">Amazon (company)</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Amazon_(company)</data>
+    </edge>
+    <edge source="Amazon" target="1994" id="0">
+      <data key="d2">FOUNDED_IN</data>
+      <data key="d3">Founded in 1994 by Jeff Bezos</data>
+      <data key="d4">Amazon (company)</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Amazon_(company)</data>
+    </edge>
+    <edge source="Amazon" target="Bellevue, Washington" id="0">
+      <data key="d2">FOUNDED_IN</data>
+      <data key="d3">Amazon was founded as "Cadabra" by Jeff Bezos, after he relocated from New York City to Bellevue, Washington</data>
+      <data key="d4">Amazon (company)</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Amazon_(company)</data>
+    </edge>
+    <edge source="Amazon" target="Amazon Web Services" id="0">
+      <data key="d2">CREATED</data>
+      <data key="d3">In 2002, the company launched Amazon Web Services (AWS)</data>
+      <data key="d4">Amazon (company)</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Amazon_(company)</data>
+    </edge>
+    <edge source="Amazon" target="Fulfillment by Amazon" id="0">
+      <data key="d2">CREATED</data>
+      <data key="d3">In 2006, Amazon launched the Fulfillment by Amazon program</data>
+      <data key="d4">Amazon (company)</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Amazon_(company)</data>
+    </edge>
+    <edge source="Amazon" target="Kindle e-readers" id="0">
+      <data key="d2">DEVELOPS</data>
+      <data key="d3">Amazon also produces consumer electronics—most notably, Kindle e-readers</data>
+      <data key="d4">Amazon (company)</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Amazon_(company)</data>
+    </edge>
+    <edge source="Amazon" target="Saks' acquisition of Neiman Marcus" id="0">
+      <data key="d2">INVESTED_IN</data>
+      <data key="d3">Amazon invested $475 million into Saks’ acquisition of Neiman Marcus</data>
+      <data key="d4">Amazon (company)</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Amazon_(company)</data>
+    </edge>
+    <edge source="Amazon" target="OpenAI" id="0">
+      <data key="d2">ENTERED_TALKS_WITH</data>
+      <data key="d3">In January 2026, Amazon entered talks with OpenAI to invest up to $50 billion.</data>
+      <data key="d4">Amazon (company)</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Amazon_(company)</data>
+    </edge>
+    <edge source="Google" target="Anthropic" id="0">
+      <data key="d2">INVESTED_IN</data>
+      <data key="d3">In October 2023, Google invested $500 million in Anthropic and committed to an additional $1.5 billion over time. In March 2025, Google agreed to invest another $1 billion in Anthropic.</data>
+      <data key="d4">Anthropic</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Anthropic</data>
+    </edge>
+    <edge source="DeepMind Technologies Limited" target="United Kingdom" id="0">
+      <data key="d2">FOUNDED_IN</data>
+      <data key="d3">"Founded in the UK in 2010"; "founded by Demis Hassabis, Shane Legg and Mustafa Suleyman in November 2010."</data>
+      <data key="d4">Google DeepMind</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Google_DeepMind</data>
+    </edge>
+    <edge source="DeepMind Technologies Limited" target="Demis Hassabis" id="0">
+      <data key="d2">FOUNDED_BY</data>
+      <data key="d3">"founded by Demis Hassabis, Shane Legg and Mustafa Suleyman in November 2010."</data>
+      <data key="d4">Google DeepMind</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Google_DeepMind</data>
+    </edge>
+    <edge source="DeepMind Technologies Limited" target="Shane Legg" id="0">
+      <data key="d2">FOUNDED_BY</data>
+      <data key="d3">"founded by Demis Hassabis, Shane Legg and Mustafa Suleyman in November 2010."</data>
+      <data key="d4">Google DeepMind</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Google_DeepMind</data>
+    </edge>
+    <edge source="DeepMind Technologies Limited" target="Mustafa Suleyman" id="0">
+      <data key="d2">FOUNDED_BY</data>
+      <data key="d3">"founded by Demis Hassabis, Shane Legg and Mustafa Suleyman in November 2010."</data>
+      <data key="d4">Google DeepMind</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Google_DeepMind</data>
+    </edge>
+    <edge source="DeepMind Technologies Limited" target="Google" id="0">
+      <data key="d2">ACQUIRED_BY</data>
+      <data key="d3">"On 26 January 2014, Google confirmed its acquisition of DeepMind" (reported price between $400 million and $650 million).</data>
+      <data key="d4">Google DeepMind</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Google_DeepMind</data>
+    </edge>
+    <edge source="DeepMind Technologies Limited" target="Alphabet Inc." id="0">
+      <data key="d2">SUBSIDIARY_OF</data>
+      <data key="d3">"DeepMind ... is a British-American artificial intelligence (AI) research laboratory which serves as a subsidiary of Alphabet Inc."</data>
+      <data key="d4">Google DeepMind</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Google_DeepMind</data>
+    </edge>
+    <edge source="DeepMind Technologies Limited" target="Google Brain" id="0">
+      <data key="d2">MERGED_WITH</data>
+      <data key="d3">"merged with Google AI's Google Brain division to become Google DeepMind in April 2023."</data>
+      <data key="d4">Google DeepMind</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Google_DeepMind</data>
+    </edge>
+    <edge source="DeepMind Technologies Limited" target="London" id="0">
+      <data key="d2">HEADQUARTERED_IN</data>
+      <data key="d3">"The company is headquartered in London"</data>
+      <data key="d4">Google DeepMind</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Google_DeepMind</data>
+    </edge>
+    <edge source="DeepMind Technologies Limited" target="United States; Canada; France; Germany; Switzerland" id="0">
+      <data key="d2">HAS_RESEARCH_CENTER_IN</data>
+      <data key="d3">"with research centres in the United States, Canada, France, Germany, and Switzerland."</data>
+      <data key="d4">Google DeepMind</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Google_DeepMind</data>
+    </edge>
+    <edge source="DeepMind Technologies Limited" target="AlphaGo" id="0">
+      <data key="d2">CREATED</data>
+      <data key="d3">"AlphaGo, developed by DeepMind, beat Lee Sedol ... in March 2016"</data>
+      <data key="d4">Google DeepMind</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Google_DeepMind</data>
+    </edge>
+    <edge source="DeepMind Technologies Limited" target="AlphaZero" id="0">
+      <data key="d2">CREATED</data>
+      <data key="d3">"AlphaZero, a modified version of AlphaGo Zero, gained superhuman abilities at chess and shogi."</data>
+      <data key="d4">Google DeepMind</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Google_DeepMind</data>
+    </edge>
+    <edge source="DeepMind Technologies Limited" target="MuZero" id="0">
+      <data key="d2">CREATED</data>
+      <data key="d3">"In 2019, DeepMind released a new model named MuZero that mastered the domains of Go, chess, shogi, and Atari 2600 games without human data..."</data>
+      <data key="d4">Google DeepMind</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Google_DeepMind</data>
+    </edge>
+    <edge source="DeepMind Technologies Limited" target="AlphaFold" id="0">
+      <data key="d2">CREATED</data>
+      <data key="d3">"In 2020, DeepMind made significant advances ... with AlphaFold, which achieved state of the art records on benchmark tests for protein folding prediction."</data>
+      <data key="d4">Google DeepMind</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Google_DeepMind</data>
+    </edge>
+    <edge source="DeepMind Technologies Limited" target="Gemini; Imagen; Veo; Lyria" id="0">
+      <data key="d2">DEVELOPS</data>
+      <data key="d3">"Google DeepMind has become responsible for the development of Gemini ... and other generative AI tools, such as the text-to-image model Imagen, the text-to-video model Veo, and the text-to-music model Lyria."</data>
+      <data key="d4">Google DeepMind</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Google_DeepMind</data>
+    </edge>
+    <edge source="Founders Fund" target="DeepMind Technologies Limited" id="0">
+      <data key="d2">INVESTED_IN</data>
+      <data key="d3">"Major venture capital firms Horizons Ventures and Founders Fund invested in the company"</data>
+      <data key="d4">Google DeepMind</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Google_DeepMind</data>
+    </edge>
+    <edge source="Google LLC" target="1998" id="0">
+      <data key="d2">FOUNDED_IN</data>
+      <data key="d3">"Google was founded in 1998 by American computer scientists Larry Page and Sergey Brin."</data>
+      <data key="d4">Google</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Google</data>
+    </edge>
+    <edge source="Google LLC" target="Larry Page" id="0">
+      <data key="d2">FOUNDED_BY</data>
+      <data key="d3">"Google was founded in 1998 by American computer scientists Larry Page and Sergey Brin."</data>
+      <data key="d4">Google</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Google</data>
+    </edge>
+    <edge source="Google LLC" target="Sergey Brin" id="0">
+      <data key="d2">FOUNDED_BY</data>
+      <data key="d3">"Google was founded in 1998 by American computer scientists Larry Page and Sergey Brin."</data>
+      <data key="d4">Google</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Google</data>
+    </edge>
+    <edge source="Google LLC" target="Alphabet Inc." id="0">
+      <data key="d2">SUBSIDIARY_OF</data>
+      <data key="d3">"In 2015, Google was reorganized as a wholly owned subsidiary of Alphabet Inc."</data>
+      <data key="d4">Google</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Google</data>
+    </edge>
+    <edge source="Google LLC" target="TensorFlow" id="0">
+      <data key="d2">DEVELOPS</data>
+      <data key="d3">"These products... machine learning APIs (TensorFlow)..."</data>
+      <data key="d4">Google</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Google</data>
+    </edge>
+    <edge source="Google LLC" target="Android" id="0">
+      <data key="d2">DEVELOPS</data>
+      <data key="d3">"These products address a wide range of use cases, including... operating systems (Android and ChromeOS)..."</data>
+      <data key="d4">Google</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Google</data>
+    </edge>
+    <edge source="Sundar Pichai" target="Google LLC" id="0">
+      <data key="d2">CEO_OF</data>
+      <data key="d3">"Sundar Pichai was appointed CEO of Google in 2015, replacing Larry Page..."</data>
+      <data key="d4">Google</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Google</data>
+    </edge>
+    <edge source="Sundar Pichai" target="Alphabet Inc." id="0">
+      <data key="d2">CEO_OF</data>
+      <data key="d3">"In 2019, Pichai also became the CEO of Alphabet."</data>
+      <data key="d4">Google</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Google</data>
+    </edge>
+    <edge source="PageRank" target="Larry Page" id="0">
+      <data key="d2">CREATED</data>
+      <data key="d3">"They called this algorithm PageRank; it determined a website's relevance... Page told his ideas to Hassan, who began writing the code to implement Page's ideas."</data>
+      <data key="d4">Google</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Google</data>
+    </edge>
+    <edge source="Andy Bechtolsheim" target="Google LLC" id="0">
+      <data key="d2">INVESTED_IN</data>
+      <data key="d3">"Google was initially funded by an August 1998 investment of $100,000 from Andy Bechtolsheim."</data>
+      <data key="d4">Google</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Google</data>
+    </edge>
+    <edge source="Kleiner Perkins" target="Google LLC" id="0">
+      <data key="d2">INVESTED_IN</data>
+      <data key="d3">"a new $25 million round of funding was announced on June 7, 1999, with major investors including the venture capital firms Kleiner Perkins and Sequoia Capital."</data>
+      <data key="d4">Google</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Google</data>
+    </edge>
+    <edge source="Sequoia Capital" target="Google LLC" id="0">
+      <data key="d2">INVESTED_IN</data>
+      <data key="d3">"a new $25 million round of funding was announced on June 7, 1999, with major investors including the venture capital firms Kleiner Perkins and Sequoia Capital."</data>
+      <data key="d4">Google</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Google</data>
+    </edge>
+    <edge source="Craig Silverstein" target="Google LLC" id="0">
+      <data key="d2">WORKED_AT</data>
+      <data key="d3">"Craig Silverstein, a fellow PhD student at Stanford, was hired as the first employee."</data>
+      <data key="d4">Google</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Google</data>
+    </edge>
+    <edge source="Bill Gates" target="Microsoft" id="0">
+      <data key="d2">CEO_OF</data>
+      <data key="d3">Gates and Allen established Microsoft on April 4, 1975, with Gates as CEO,</data>
+      <data key="d4">Microsoft</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Microsoft</data>
+    </edge>
+    <edge source="Steve Ballmer" target="Microsoft" id="0">
+      <data key="d2">CEO_OF</data>
+      <data key="d3">Steve Ballmer replaced Gates as CEO in 2000.</data>
+      <data key="d4">Microsoft</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Microsoft</data>
+    </edge>
+    <edge source="Satya Nadella" target="Microsoft" id="0">
+      <data key="d2">CEO_OF</data>
+      <data key="d3">Since Satya Nadella became CEO in 2014, the company has changed focus towards cloud computing and acquired LinkedIn in 2016.</data>
+      <data key="d4">Microsoft</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Microsoft</data>
+    </edge>
+    <edge source="LinkedIn" target="Microsoft" id="0">
+      <data key="d2">ACQUIRED_BY</data>
+      <data key="d3">Since Satya Nadella became CEO in 2014, the company has changed focus towards cloud computing and acquired LinkedIn in 2016.</data>
+      <data key="d4">Microsoft</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Microsoft</data>
+    </edge>
+    <edge source="Activision Blizzard" target="Microsoft" id="0">
+      <data key="d2">ACQUIRED_BY</data>
+      <data key="d3">Under his direction, the company has expanded its video gaming business to support the Xbox brand, establishing the Microsoft Gaming division in 2022 and acquiring Activision Blizzard in 2023.</data>
+      <data key="d4">Microsoft</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Microsoft</data>
+    </edge>
+    <edge source="Meta Platforms, Inc." target="Menlo Park, California" id="0">
+      <data key="d2">HEADQUARTERED_IN</data>
+      <data key="d3">Meta Platforms, Inc. (doing business as Meta) is an American multinational technology company headquartered in Menlo Park, California.</data>
+      <data key="d4">Meta Platforms</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Meta_Platforms</data>
+    </edge>
+    <edge source="Meta Platforms, Inc." target="Facebook" id="0">
+      <data key="d2">OWNS</data>
+      <data key="d3">Meta owns and operates several prominent social media platforms and communication services, including Facebook, Instagram, WhatsApp, Messenger, Threads, and Manus.</data>
+      <data key="d4">Meta Platforms</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Meta_Platforms</data>
+    </edge>
+    <edge source="Meta Platforms, Inc." target="Instagram" id="0">
+      <data key="d2">OWNS</data>
+      <data key="d3">Meta owns and operates several prominent social media platforms and communication services, including Facebook, Instagram, WhatsApp, Messenger, Threads, and Manus.</data>
+      <data key="d4">Meta Platforms</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Meta_Platforms</data>
+    </edge>
+    <edge source="Meta Platforms, Inc." target="WhatsApp" id="0">
+      <data key="d2">OWNS</data>
+      <data key="d3">Meta owns and operates several prominent social media platforms and communication services, including Facebook, Instagram, WhatsApp, Messenger, Threads, and Manus.</data>
+      <data key="d4">Meta Platforms</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Meta_Platforms</data>
+    </edge>
+    <edge source="Meta Platforms, Inc." target="Messenger" id="0">
+      <data key="d2">OWNS</data>
+      <data key="d3">Meta owns and operates several prominent social media platforms and communication services, including Facebook, Instagram, WhatsApp, Messenger, Threads, and Manus.</data>
+      <data key="d4">Meta Platforms</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Meta_Platforms</data>
+    </edge>
+    <edge source="Meta Platforms, Inc." target="TheFacebook, Inc." id="0">
+      <data key="d2">CREATED_AS</data>
+      <data key="d3">The company was originally established in 2004 as TheFacebook, Inc., and was renamed Facebook, Inc. in 2005.</data>
+      <data key="d4">Meta Platforms</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Meta_Platforms</data>
+    </edge>
+    <edge source="Meta Platforms, Inc." target="2004" id="0">
+      <data key="d2">FOUNDED_IN</data>
+      <data key="d3">The company was originally established in 2004 as TheFacebook, Inc., and was renamed Facebook, Inc. in 2005.</data>
+      <data key="d4">Meta Platforms</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Meta_Platforms</data>
+    </edge>
+    <edge source="Meta Platforms, Inc." target="97.8%" id="0">
+      <data key="d2">AD_REVENUE_SHARE</data>
+      <data key="d3">The company also operates an advertising network for its own sites and third parties; as of 2023, advertising accounted for 97.8 percent of its total revenue.</data>
+      <data key="d4">Meta Platforms</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Meta_Platforms</data>
+    </edge>
+    <edge source="Meta Platforms, Inc." target="31st on the Forbes Global 2000" id="0">
+      <data key="d2">RANKED_ON</data>
+      <data key="d3">In 2023, Meta was ranked 31st on the Forbes Global 2000 list of the world's largest public companies.</data>
+      <data key="d4">Meta Platforms</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Meta_Platforms</data>
+    </edge>
+    <edge source="Meta Platforms, Inc." target="US$35.3 billion" id="0">
+      <data key="d2">RANKED_3RD_IN_R_AND_D_SPENDING</data>
+      <data key="d3">As of 2022, it was the world's third-largest spender on research and development, with R&amp;D expenses totaling US$35.3 billion.</data>
+      <data key="d4">Meta Platforms</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Meta_Platforms</data>
+    </edge>
+    <edge source="Facebook, Inc." target="Meta Platforms, Inc." id="0">
+      <data key="d2">REBRANDED_AS</data>
+      <data key="d3">In 2021, it rebranded as Meta Platforms, Inc. to reflect a strategic shift toward developing the metaverse.</data>
+      <data key="d4">Meta Platforms</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Meta_Platforms</data>
+    </edge>
+    <edge source="Facebook, Inc." target="2012-01-01" id="0">
+      <data key="d2">FILED_FOR_IPO_ON</data>
+      <data key="d3">Facebook filed for an initial public offering (IPO) on January 1, 2012.</data>
+      <data key="d4">Meta Platforms</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Meta_Platforms</data>
+    </edge>
+    <edge source="Facebook, Inc." target="$16 billion" id="0">
+      <data key="d2">IPO_RAISED</data>
+      <data key="d3">The IPO raised $16 billion, making it the third-largest in US history.</data>
+      <data key="d4">Meta Platforms</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Meta_Platforms</data>
+    </edge>
+    <edge source="Nvidia" target="Santa Clara, California" id="0">
+      <data key="d2">HEADQUARTERED_IN</data>
+      <data key="d3">"Nvidia Corporation ... is an American technology company headquartered in Santa Clara, California."</data>
+      <data key="d4">Nvidia</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Nvidia</data>
+    </edge>
+    <edge source="Nvidia" target="April 5, 1993" id="0">
+      <data key="d2">FOUNDED_IN</data>
+      <data key="d3">"Nvidia was founded on April 5, 1993, by Jensen Huang, Chris Malachowsky, and Curtis Priem."</data>
+      <data key="d4">Nvidia</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Nvidia</data>
+    </edge>
+    <edge source="Nvidia" target="Jensen Huang" id="0">
+      <data key="d2">FOUNDED_BY</data>
+      <data key="d3">"Founded in 1993 by Jensen Huang, Chris Malachowsky, and Curtis Priem"</data>
+      <data key="d4">Nvidia</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Nvidia</data>
+    </edge>
+    <edge source="Nvidia" target="Chris Malachowsky" id="0">
+      <data key="d2">FOUNDED_BY</data>
+      <data key="d3">"Founded in 1993 by Jensen Huang, Chris Malachowsky, and Curtis Priem"</data>
+      <data key="d4">Nvidia</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Nvidia</data>
+    </edge>
+    <edge source="Nvidia" target="Curtis Priem" id="0">
+      <data key="d2">FOUNDED_BY</data>
+      <data key="d3">"Founded in 1993 by Jensen Huang, Chris Malachowsky, and Curtis Priem"</data>
+      <data key="d4">Nvidia</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Nvidia</data>
+    </edge>
+    <edge source="Nvidia" target="Graphics Processing Units" id="0">
+      <data key="d2">DEVELOPS</data>
+      <data key="d3">"The company develops graphics processing units (GPUs), systems on chips (SoCs), and application programming interfaces (APIs)..."</data>
+      <data key="d4">Nvidia</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Nvidia</data>
+    </edge>
+    <edge source="Nvidia" target="CUDA" id="0">
+      <data key="d2">CREATED</data>
+      <data key="d3">"the company invested over a billion dollars to develop CUDA, a software platform and API that enabled GPUs to run massively parallel programs..."</data>
+      <data key="d4">Nvidia</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Nvidia</data>
+    </edge>
+    <edge source="Nvidia" target="TOP500 supercomputers" id="0">
+      <data key="d2">PROVIDED_CHIPS_FOR</data>
+      <data key="d3">"provided chips for over 75% of the world's TOP500 supercomputers."</data>
+      <data key="d4">Nvidia</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Nvidia</data>
+    </edge>
+    <edge source="Nvidia" target="92% of the discrete desktop and laptop GPU market" id="0">
+      <data key="d2">HELD_MARKET_SHARE</data>
+      <data key="d3">"As of the first quarter of 2025, Nvidia held a 92% share of the discrete desktop and laptop GPU market."</data>
+      <data key="d4">Nvidia</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Nvidia</data>
+    </edge>
+    <edge source="Nvidia" target="3dfx" id="0">
+      <data key="d2">ACQUIRED_INTELLECTUAL_ASSETS_OF</data>
+      <data key="d3">"In December 2000, Nvidia reached an agreement to acquire the intellectual assets of its one-time rival 3dfx."</data>
+      <data key="d4">Nvidia</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Nvidia</data>
+    </edge>
+    <edge source="Nvidia" target="GeForce Now" id="0">
+      <data key="d2">OPERATES</data>
+      <data key="d3">"...and operates the GeForce Now cloud gaming service."</data>
+      <data key="d4">Nvidia</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Nvidia</data>
+    </edge>
+    <edge source="Jensen Huang" target="Nvidia" id="0">
+      <data key="d2">CEO_OF</data>
+      <data key="d3">"Huang decided to leave LSI and become the chief executive officer of their new startup."</data>
+      <data key="d4">Nvidia</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Nvidia</data>
+    </edge>
+    <edge source="Sega" target="Nvidia" id="0">
+      <data key="d2">INVESTED_IN</data>
+      <data key="d3">"Sega's management [was persuaded] to invest $5 million into the company."</data>
+      <data key="d4">Nvidia</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Nvidia</data>
+    </edge>
+    <edge source="International Business Machines Corporation" target="Armonk, New York" id="0">
+      <data key="d2">HEADQUARTERED_IN</data>
+      <data key="d3">International Business Machines Corporation ... is an American multinational technology company headquartered in Armonk, New York</data>
+      <data key="d4">IBM</data>
+      <data key="d5">https://en.wikipedia.org/wiki/IBM</data>
+    </edge>
+    <edge source="International Business Machines Corporation" target="1911-06-16" id="0">
+      <data key="d2">FOUNDED_IN</data>
+      <data key="d3">On June 16, 1911, their four companies were amalgamated ... forming ... the Computing-Tabulating-Recording Company (CTR)</data>
+      <data key="d4">IBM</data>
+      <data key="d5">https://en.wikipedia.org/wiki/IBM</data>
+    </edge>
+    <edge source="International Business Machines Corporation" target="IBM System/360" id="0">
+      <data key="d2">CREATED</data>
+      <data key="d3">On April 7, 1964, IBM launched the first computer system family, the IBM System/360.</data>
+      <data key="d4">IBM</data>
+      <data key="d5">https://en.wikipedia.org/wiki/IBM</data>
+    </edge>
+    <edge source="International Business Machines Corporation" target="hard disk drive" id="0">
+      <data key="d2">CREATED</data>
+      <data key="d3">The IBM 305 RAMAC introduced the hard disk drive in 1956.</data>
+      <data key="d4">IBM</data>
+      <data key="d5">https://en.wikipedia.org/wiki/IBM</data>
+    </edge>
+    <edge source="International Business Machines Corporation" target="quantum computing" id="0">
+      <data key="d2">DEVELOPS</data>
+      <data key="d3">The company has made inroads in advanced computer chips, quantum computing, artificial intelligence, and data infrastructure.</data>
+      <data key="d4">IBM</data>
+      <data key="d5">https://en.wikipedia.org/wiki/IBM</data>
+    </edge>
+    <edge source="Computing-Tabulating-Recording Company" target="Charles Ranlett Flint" id="0">
+      <data key="d2">FOUNDED_BY</data>
+      <data key="d3">On June 16, 1911, their four companies were amalgamated in New York State by Charles Ranlett Flint forming ... the Computing-Tabulating-Recording Company (CTR)</data>
+      <data key="d4">IBM</data>
+      <data key="d5">https://en.wikipedia.org/wiki/IBM</data>
+    </edge>
+    <edge source="Computing-Tabulating-Recording Company" target="International Business Machines" id="0">
+      <data key="d2">RENAMED_TO</data>
+      <data key="d3">Watson never liked the clumsy hyphenated name "Computing-Tabulating-Recording Company" ... the name was changed on February 14, 1924.</data>
+      <data key="d4">IBM</data>
+      <data key="d5">https://en.wikipedia.org/wiki/IBM</data>
+    </edge>
+    <edge source="Deutsche Hollerith Maschinen GmbH" target="International Business Machines Corporation" id="0">
+      <data key="d2">SUBSIDIARY_OF</data>
+      <data key="d3">IBM's majority-owned German subsidiary, Deutsche Hollerith Maschinen GmbH (Dehomag), supplied this equipment</data>
+      <data key="d4">IBM</data>
+      <data key="d5">https://en.wikipedia.org/wiki/IBM</data>
+    </edge>
+    <edge source="IBM microcomputer division" target="Lenovo" id="0">
+      <data key="d2">ACQUIRED_BY</data>
+      <data key="d3">Since the 1990s, IBM has concentrated on ...; it sold its microcomputer division to Lenovo in 2005.</data>
+      <data key="d4">IBM</data>
+      <data key="d5">https://en.wikipedia.org/wiki/IBM</data>
+    </edge>
+    <edge source="Thomas J. Watson Sr." target="Computing-Tabulating-Recording Company" id="0">
+      <data key="d2">WORKED_AT</data>
+      <data key="d3">Watson joined CTR as general manager and then, 11 months later, was made President</data>
+      <data key="d4">IBM</data>
+      <data key="d5">https://en.wikipedia.org/wiki/IBM</data>
+    </edge>
+    <edge source="Forrest Parry" target="magnetic stripe card" id="0">
+      <data key="d2">CREATED</data>
+      <data key="d3">In 1969, IBM engineer Forrest Parry invented the magnetic stripe card that would become ubiquitous for credit/debit/ATM cards.</data>
+      <data key="d4">IBM</data>
+      <data key="d5">https://en.wikipedia.org/wiki/IBM</data>
+    </edge>
+    <edge source="Arthur L. Samuel" target="machine-learning checkers program on an IBM 704" id="0">
+      <data key="d2">CREATED</data>
+      <data key="d3">In 1956 ... Arthur L. Samuel of IBM's Poughkeepsie, New York, laboratory programmed an IBM 704 not merely to play checkers but "learn" from its own experience.</data>
+      <data key="d4">IBM</data>
+      <data key="d5">https://en.wikipedia.org/wiki/IBM</data>
+    </edge>
+    <edge source="Whole Foods Market" target="Amazon" id="0">
+      <data key="d2">ACQUIRED_BY</data>
+      <data key="d3">Its acquisition of Whole Foods in August 2017 for US$13.4 billion</data>
+      <data key="d4">Amazon (company)</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Amazon_(company)</data>
+    </edge>
+    <edge source="Metro-Goldwyn-Mayer" target="Amazon" id="0">
+      <data key="d2">ACQUIRED_BY</data>
+      <data key="d3">including the Metro-Goldwyn-Mayer studio it acquired in March 2022</data>
+      <data key="d4">Amazon (company)</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Amazon_(company)</data>
+    </edge>
+    <edge source="Zoox" target="Amazon" id="0">
+      <data key="d2">SUBSIDIARY_OF</data>
+      <data key="d3">The company has multiple subsidiaries, including Zoox, a self-driving car division</data>
+      <data key="d4">Amazon (company)</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Amazon_(company)</data>
+    </edge>
+    <edge source="Kuiper Systems" target="Amazon" id="0">
+      <data key="d2">SUBSIDIARY_OF</data>
+      <data key="d3">The company has multiple subsidiaries, including ... Kuiper Systems, a satellite Internet provider</data>
+      <data key="d4">Amazon (company)</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Amazon_(company)</data>
+    </edge>
+    <edge source="Andy Jassy" target="Amazon" id="0">
+      <data key="d2">CEO_OF</data>
+      <data key="d3">The transition officially took place on July 5, 2021, with ... Andy Jassy replacing him as CEO.</data>
+      <data key="d4">Amazon (company)</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Amazon_(company)</data>
+    </edge>
+    <edge source="Apple Inc." target="Steve Jobs" id="0">
+      <data key="d2">FOUNDED_BY</data>
+      <data key="d3">Founded in 1976 as Apple Computer Company by Steve Jobs, Steve Wozniak and Ronald Wayne</data>
+      <data key="d4">Apple Inc.</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Apple_Inc.</data>
+    </edge>
+    <edge source="Apple Inc." target="Steve Wozniak" id="0">
+      <data key="d2">FOUNDED_BY</data>
+      <data key="d3">Founded in 1976 as Apple Computer Company by Steve Jobs, Steve Wozniak and Ronald Wayne</data>
+      <data key="d4">Apple Inc.</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Apple_Inc.</data>
+    </edge>
+    <edge source="Apple Inc." target="Ronald Wayne" id="0">
+      <data key="d2">FOUNDED_BY</data>
+      <data key="d3">Founded in 1976 as Apple Computer Company by Steve Jobs, Steve Wozniak and Ronald Wayne</data>
+      <data key="d4">Apple Inc.</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Apple_Inc.</data>
+    </edge>
+    <edge source="Apple Inc." target="1976" id="0">
+      <data key="d2">FOUNDED_IN</data>
+      <data key="d3">Founded in 1976 as Apple Computer Company</data>
+      <data key="d4">Apple Inc.</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Apple_Inc.</data>
+    </edge>
+    <edge source="Apple Inc." target="Cupertino, California" id="0">
+      <data key="d2">HEADQUARTERED_IN</data>
+      <data key="d3">Apple Inc. is an American multinational technology company headquartered in Cupertino, California, in Silicon Valley</data>
+      <data key="d4">Apple Inc.</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Apple_Inc.</data>
+    </edge>
+    <edge source="Apple Inc." target="iPhone" id="0">
+      <data key="d2">DEVELOPS</data>
+      <data key="d3">Apple's product lineup includes portable and home hardware like the iPhone, iPad, Mac, Apple Watch, and AirPods</data>
+      <data key="d4">Apple Inc.</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Apple_Inc.</data>
+    </edge>
+    <edge source="Apple Inc." target="iTunes Store" id="0">
+      <data key="d2">CREATED</data>
+      <data key="d3">Under his leadership, Apple returned to profitability by ... creating the iTunes Store</data>
+      <data key="d4">Apple Inc.</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Apple_Inc.</data>
+    </edge>
+    <edge source="Steve Jobs" target="Apple Inc." id="0">
+      <data key="d2">CEO_OF</data>
+      <data key="d3">Jobs resigned in 2011 for health reasons and died the same year; he was succeeded as CEO by Tim Cook</data>
+      <data key="d4">Apple Inc.</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Apple_Inc.</data>
+    </edge>
+    <edge source="Steve Wozniak" target="Apple I" id="0">
+      <data key="d2">CREATED</data>
+      <data key="d3">The company's first product was the Apple I, a computer designed and hand-built entirely by Wozniak</data>
+      <data key="d4">Apple Inc.</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Apple_Inc.</data>
+    </edge>
+    <edge source="Steve Wozniak" target="Apple II" id="0">
+      <data key="d2">CREATED</data>
+      <data key="d3">The Apple II, also designed by Wozniak, was introduced on April 16, 1977</data>
+      <data key="d4">Apple Inc.</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Apple_Inc.</data>
+    </edge>
+    <edge source="Mike Markkula" target="Apple Inc." id="0">
+      <data key="d2">INVESTED_IN</data>
+      <data key="d3">Multimillionaire Mike Markkula provided essential business expertise and funding of $250,000 ... during the incorporation of Apple</data>
+      <data key="d4">Apple Inc.</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Apple_Inc.</data>
+    </edge>
+    <edge source="NeXT" target="Apple Inc." id="0">
+      <data key="d2">ACQUIRED_BY</data>
+      <data key="d3">To overhaul its market strategy, Apple acquired NeXT, bringing Jobs back to the company</data>
+      <data key="d4">Apple Inc.</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Apple_Inc.</data>
+    </edge>
+    <edge source="Tim Cook" target="Apple Inc." id="0">
+      <data key="d2">CEO_OF</data>
+      <data key="d3">Jobs ... was succeeded as CEO by Tim Cook</data>
+      <data key="d4">Apple Inc.</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Apple_Inc.</data>
+    </edge>
+    <edge source="John Ternus" target="Apple Inc." id="0">
+      <data key="d2">CEO_OF</data>
+      <data key="d3">Tim Cook, who will be succeeded by John Ternus in 2026</data>
+      <data key="d4">Apple Inc.</data>
+      <data key="d5">https://en.wikipedia.org/wiki/Apple_Inc.</data>
+    </edge>
+  </graph>
+</graphml>

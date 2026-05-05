@@ -1,0 +1,251 @@
+[
+  {
+    "question": "Which organizations are directly connected to OpenAI through founders, investors, partners, or created products?",
+    "seed_nodes": [
+      "OpenAI",
+      "OpenAI, Inc.",
+      "OpenAI LP",
+      "OpenAI Foundation"
+    ],
+    "flat_answer": "OpenAI is directly connected to the following organizations:\n\n1. **Anthropic**: Founded by former OpenAI employees, including siblings Daniela and Dario Amodei. Dario was previously OpenAI's Vice President of Research (source: Anthropic).\n   \n2. **Google**: Through a cloud partnership that Anthropic established with Google, enabling access to Google's AI compute capacity (source: Anthropic).\n\n3. **Microsoft**: Expected to invest in Anthropic and engaged in a computing partnership providing AI infrastructure (source: Anthropic).\n\n4. **Nvidia**: Anticipated to invest in Anthropic, suggesting a connection through infrastructure and resources (source: Anthropic).\n\nMissing information includes details about other potential investors or partners connected to OpenAI not mentioned in the context provided.",
+    "graphrag_answer": "OpenAI is directly connected to the following organizations through founders, investors, partners, or created products:\n\n1. **Microsoft** - Investor and partner (Microsoft --INVESTED_IN--> OpenAI; Microsoft --PARTNERED_WITH--> OpenAI)\n2. **OpenAI Global, LLC** - A subsidiary created by OpenAI, Inc. (OpenAI, Inc. --CREATED--> OpenAI Global, LLC)\n3. **OpenAI LP** - A for-profit subsidiary created by OpenAI, Inc. (OpenAI, Inc. --CREATED--> OpenAI LP)\n4. **Amazon** - Entered talks for a potential investment (Amazon --ENTERED_TALKS_WITH--> OpenAI)\n\nThe context lacks specific details on any direct product creations or partnerships with other organizations aside from Microsoft and Amazon. Further connections and information on investors or partners would provide a more comprehensive view.",
+    "flat_latency_ms": 4756,
+    "graphrag_latency_ms": 2469
+  },
+  {
+    "question": "What relationships connect Microsoft to OpenAI?",
+    "seed_nodes": [
+      "Microsoft",
+      "OpenAI",
+      "OpenAI, Inc.",
+      "OpenAI LP"
+    ],
+    "flat_answer": "The provided context does not explicitly outline the relationships between Microsoft and OpenAI. It mentions that Microsoft was expected to invest significantly in Anthropic, a company founded by former OpenAI employees, but it lacks direct statements about Microsoft’s involvement with OpenAI or any specific partnerships or collaborations.\n\nWhat is missing includes:\n1. Details on Microsoft’s investment or partnership with OpenAI.\n2. Information on any specific products or projects developed in collaboration between Microsoft and OpenAI.\n3. Historical context regarding Microsoft's role in funding or supporting OpenAI directly.",
+    "graphrag_answer": "Microsoft is connected to OpenAI through several key relationships:\n\n1. Microsoft has invested in OpenAI LP, with specific investments reported to be over $13 billion (Microsoft --INVESTED_IN--> OpenAI).\n2. Microsoft further holds a 27% stake in OpenAI Group PBC (Microsoft --INVESTED_IN--> OpenAI Group PBC).\n3. Microsoft has partnered with OpenAI to provide Azure cloud computing resources (Microsoft --PARTNERED_WITH--> OpenAI).\n\nThese connections highlight Microsoft's strong financial and collaborative ties to OpenAI.",
+    "flat_latency_ms": 1625,
+    "graphrag_latency_ms": 2267
+  },
+  {
+    "question": "Which people founded OpenAI, and which of them is also linked as CEO of OpenAI?",
+    "seed_nodes": [
+      "OpenAI",
+      "OpenAI, Inc.",
+      "OpenAI LP",
+      "OpenAI Foundation"
+    ],
+    "flat_answer": "The context does not provide specific information about the founders of OpenAI or who is the CEO of OpenAI. To accurately answer the question, details regarding the founders of OpenAI and its current CEO are needed.",
+    "graphrag_answer": "OpenAI was founded by Elon Musk, Sam Altman, Ilya Sutskever, Greg Brockman, Trevor Blackwell, Vicki Cheung, Andrej Karpathy, Durk Kingma, John Schulman, Pamela Vagata, and Wojciech Zaremba (OpenAI --FOUNDED_BY-->). Sam Altman is also linked as CEO of OpenAI (Sam Altman --CEO_OF--> OpenAI).",
+    "flat_latency_ms": 1051,
+    "graphrag_latency_ms": 1584
+  },
+  {
+    "question": "Which company created ChatGPT, and which model families or products does that same company develop?",
+    "seed_nodes": [
+      "ChatGPT",
+      "Computing-Tabulating-Recording Company",
+      "Sam Altman",
+      "GPT family (generative pre-trained transformer) large language models"
+    ],
+    "flat_answer": "ChatGPT was created by OpenAI. The model families and products developed by OpenAI include the GPT family of large language models, the DALL-E series of text-to-image models, and the Sora series of text-to-video models (source: OpenAI).",
+    "graphrag_answer": "OpenAI created ChatGPT. The company develops the GPT family of large language models, the DALL·E series of text-to-image models, and the Sora series of text-to-video models (Source: OpenAI).",
+    "flat_latency_ms": 1508,
+    "graphrag_latency_ms": 1493
+  },
+  {
+    "question": "Which companies invested in or entered talks with OpenAI, and what are the relation types?",
+    "seed_nodes": [
+      "OpenAI",
+      "31st on the Forbes Global 2000",
+      "OpenAI, Inc.",
+      "OpenAI LP"
+    ],
+    "flat_answer": "The context mentions that Microsoft invested over $13 billion in OpenAI and also provides Azure cloud computing resources, and it implies that Nvidia is expected to invest up to $15 billion in Anthropic, which is connected to OpenAI through its founding members. Amazon Web Services (AWS) was also one of the early investors in OpenAI.\n\n**Relation Types**:\n- Investment: Microsoft → OpenAI\n- Investment (expected): Nvidia → Anthropic (connected to OpenAI)\n- Investment: Amazon (AWS) → OpenAI\n\nMissing information includes specifics about any recent talks or negotiations by other companies regarding OpenAI beyond what is mentioned.",
+    "graphrag_answer": "The companies that invested in or entered talks with OpenAI, along with the relation types, are:\n\n1. Microsoft\n   - Relation types: **INVESTED_IN** (over $13 billion and an additional $1 billion in OpenAI LP) and **PARTNERED_WITH** (provides Azure cloud computing resources).\n\n2. Amazon\n   - Relation types: **ENTERED_TALKS_WITH** (to invest up to $50 billion) and **INVESTED_IN** (previous investments not detailed in the context).\n\nThe context is missing specific details regarding other potential investors or talks from additional companies that might also be relevant.",
+    "flat_latency_ms": 3516,
+    "graphrag_latency_ms": 2416
+  },
+  {
+    "question": "Which companies are connected to Anthropic through investment or cloud partnership?",
+    "seed_nodes": [
+      "Anthropic",
+      "31st on the Forbes Global 2000"
+    ],
+    "flat_answer": "Anthropic is connected to **Google** through a cloud partnership that provides access to Google's Tensor Processing Units (TPUs). Additionally, **Nvidia** and **Microsoft** are connected to Anthropic through expected investments of up to $15 billion and a planned purchase of computing capacity from Microsoft Azure involving Nvidia AI systems (source: Anthropic).",
+    "graphrag_answer": "Anthropic is connected to the following companies through investment or cloud partnership:\n\n1. **Amazon** - Amazon invested a total of $4 billion in Anthropic, including a $1.25 billion initial investment and subsequent additional investments, and partnered with Anthropic to provide the Claude model to U.S. intelligence and defense agencies (Source: Anthropic).\n  \n2. **Google** - Google invested $500 million in Anthropic with plans for additional investments totaling up to $1.5 billion (Source: Anthropic).\n\n3. **Amazon Web Services (AWS)** - Anthropic partnered with AWS, using it as its primary cloud provider (Source: Anthropic).\n\nMissing details could include whether there are additional companies involved in similar relationships or any recent developments post-October 2023.",
+    "flat_latency_ms": 1938,
+    "graphrag_latency_ms": 2001
+  },
+  {
+    "question": "What relationships connect Amazon, Amazon Web Services, and Anthropic?",
+    "seed_nodes": [
+      "Amazon Web Services",
+      "Anthropic",
+      "Amazon",
+      "Fulfillment by Amazon"
+    ],
+    "flat_answer": "The relationships connecting Amazon, Amazon Web Services (AWS), and Anthropic are as follows:\n\n1. **Amazon and AWS**: Amazon operates Amazon Web Services (AWS) as a subsidiary, which provides cloud computing services.\n\n2. **Anthropic and AWS**: Although the context does not provide specific details about a direct relationship, it implies that Anthropic may utilize cloud services for its operations, as cloud partnerships are common in the AI industry, particularly with Amazon's AWS.\n\n3. **Amazon and Anthropic**: The context does not establish a direct relationship between Amazon and Anthropic, such as partnerships or collaborative projects; thus, this connection is missing explicit details.\n\nIn summary, AWS is a subsidiary of Amazon, and Anthropic is likely a user of cloud services, possibly including AWS, but direct details are lacking regarding the relationship between Amazon and Anthropic.",
+    "graphrag_answer": "The relationships connecting Amazon, Amazon Web Services, and Anthropic are as follows:\n\n1. **Amazon has created Amazon Web Services**: Amazon launched AWS in 2002. (Source: Amazon)\n\n2. **Amazon Web Services is a subsidiary of Amazon**: AWS operates under Amazon as one of its subsidiaries. (Source: Amazon)\n\n3. **Anthropic has partnered with Amazon Web Services**: Anthropic uses AWS as its primary cloud provider and offers its AI models to AWS customers. (Source: Anthropic)\n\n4. **Amazon has invested in Anthropic**: Amazon is a minority stakeholder in Anthropic and has made significant financial investments totaling up to $4 billion. (Source: Anthropic)\n\nThese connections illustrate Amazon's foundational role in the establishment of AWS and its investment in Anthropic, along with Anthropic's partnership with AWS. There is no additional context missing to understand these relationships.",
+    "flat_latency_ms": 3353,
+    "graphrag_latency_ms": 3527
+  },
+  {
+    "question": "Which people founded Anthropic, and which roles are Dario Amodei and Daniela Amodei linked to?",
+    "seed_nodes": [
+      "Dario Amodei",
+      "Daniela Amodei",
+      "Anthropic"
+    ],
+    "flat_answer": "Anthropic was founded by siblings Daniela Amodei and Dario Amodei, among others. Dario Amodei is linked to the role of CEO, while Daniela Amodei is linked to the role of president (Source: Anthropic).",
+    "graphrag_answer": "Anthropic was founded by Dario Amodei and Daniela Amodei, who are linked to the roles of CEO and President, respectively. (Source: Anthropic)",
+    "flat_latency_ms": 1440,
+    "graphrag_latency_ms": 1053
+  },
+  {
+    "question": "What relationships connect Google to Anthropic and DeepMind Technologies Limited?",
+    "seed_nodes": [
+      "DeepMind Technologies Limited",
+      "Anthropic",
+      "Google",
+      "Google LLC"
+    ],
+    "flat_answer": "The relationships connecting Google to Anthropic and DeepMind Technologies Limited are as follows:\n\n1. **Google to DeepMind Technologies Limited**: DeepMind was acquired by Google in 2014 and is operated as a subsidiary under Alphabet Inc. This is outlined in the source \"Google DeepMind.\"\n\n2. **Google to Anthropic**: The context does not provide specific information about a relationship between Google and Anthropic, leaving this connection unspecified. Therefore, details on any partnership or involvement between Google and Anthropic are missing from the supplied context. \n\nIn summary, Google is linked to DeepMind through acquisition and subsidiary status, while the connection to Anthropic is not present in the provided context.",
+    "graphrag_answer": "The relationships connecting Google to Anthropic and DeepMind Technologies Limited are as follows:\n\n1. **Google to DeepMind Technologies Limited**:\n   - Google --ACQUIRED_BY--> Google.\n   - DeepMind Technologies Limited is a subsidiary of Alphabet Inc., of which Google is a part. \n\n2. **Google to Anthropic**:\n   - Google --INVESTED_IN--> Anthropic. Evidence: \"In October 2023, Google invested $500 million in Anthropic and committed to an additional $1.5 billion over time.\" \n\nThe context does not elaborate on the nature of Anthropic's relationship with DeepMind or how they might be directly connected through Google. Further details about such relationships are missing.",
+    "flat_latency_ms": 2767,
+    "graphrag_latency_ms": 2691
+  },
+  {
+    "question": "Which company acquired DeepMind Technologies Limited, and which larger organization is DeepMind a subsidiary of?",
+    "seed_nodes": [
+      "DeepMind Technologies Limited",
+      "Computing-Tabulating-Recording Company",
+      "GPT family (generative pre-trained transformer) large language models",
+      "31st on the Forbes Global 2000"
+    ],
+    "flat_answer": "DeepMind Technologies Limited was acquired by Google in 2014, and it is a subsidiary of Alphabet Inc. (source: Google DeepMind).",
+    "graphrag_answer": "DeepMind Technologies Limited was acquired by Google on January 26, 2014. DeepMind is a subsidiary of Alphabet Inc. (source: \"DeepMind Technologies Limited --ACQUIRED_BY--> Google\" and \"DeepMind Technologies Limited --SUBSIDIARY_OF--> Alphabet Inc.\").",
+    "flat_latency_ms": 1258,
+    "graphrag_latency_ms": 1761
+  },
+  {
+    "question": "Which products or systems were created by DeepMind Technologies Limited?",
+    "seed_nodes": [
+      "DeepMind Technologies Limited",
+      "Kuiper Systems",
+      "Fulfillment by Amazon",
+      "IBM System/360"
+    ],
+    "flat_answer": "The context provided does not include specific products or systems created by DeepMind Technologies Limited. It mentions various models and systems developed by DeepMind, such as AlphaGo, AlphaZero, MuZero, AlphaFold, and generative AI tools like Gemini, Imagen, Veo, and Lyria, but specific product names or systems are not clearly delineated as \"created products\" in the context. Further details on commercial products or implementations resulting from these technologies would be necessary to provide a complete answer.",
+    "graphrag_answer": "DeepMind Technologies Limited created the following products and systems:\n\n1. **AlphaGo** - Developed to play the game of Go, it famously defeated Lee Sedol in 2016. \n2. **AlphaZero** - A modified version of AlphaGo Zero that excelled in chess and shogi.\n3. **MuZero** - A model capable of mastering games like Go, chess, and Atari without human data.\n4. **AlphaFold** - Achieved state-of-the-art results in protein folding prediction.\n5. **Gemini** - A generative AI tool.\n6. **Imagen** - A text-to-image generative AI model.\n7. **Veo** - A text-to-video generative AI model.\n8. **Lyria** - A text-to-music generative AI model.\n\nThese products demonstrate DeepMind's advancements in artificial intelligence and machine learning (source: Google DeepMind).",
+    "flat_latency_ms": 3882,
+    "graphrag_latency_ms": 3553
+  },
+  {
+    "question": "Which companies did Microsoft acquire according to the graph?",
+    "seed_nodes": [
+      "Microsoft",
+      "Microsoft Gaming division",
+      "Microsoft Office",
+      "31st on the Forbes Global 2000"
+    ],
+    "flat_answer": "The supplied context does not mention any specific companies that Microsoft acquired. Information on Microsoft acquisitions is missing.",
+    "graphrag_answer": "According to the graph, Microsoft acquired the following companies:\n\n1. **Activision Blizzard** in 2023 (source: Microsoft).\n2. **LinkedIn** in 2016 (source: Microsoft). \n\nNo further details or other acquisitions are provided in the context.",
+    "flat_latency_ms": 1249,
+    "graphrag_latency_ms": 1253
+  },
+  {
+    "question": "Who founded Microsoft, and who are the Microsoft CEOs represented in the graph?",
+    "seed_nodes": [
+      "Microsoft",
+      "Microsoft Gaming division",
+      "Microsoft Office",
+      "31st on the Forbes Global 2000"
+    ],
+    "flat_answer": "The context does not provide information about the founders of Microsoft or the Microsoft CEOs. Missing information includes the names of Microsoft founders (Bill Gates and Paul Allen) and the current and past CEOs of Microsoft (e.g., Satya Nadella, Steve Ballmer).",
+    "graphrag_answer": "Microsoft was founded by **Bill Gates** and **Paul Allen** (source: Microsoft). The CEOs of Microsoft represented in the graph are **Bill Gates**, **Steve Ballmer**, and **Satya Nadella** (source: Microsoft). \n\nNo additional information is required to answer the question based on the provided context.",
+    "flat_latency_ms": 1266,
+    "graphrag_latency_ms": 1638
+  },
+  {
+    "question": "Which products does Microsoft develop according to the graph?",
+    "seed_nodes": [
+      "Microsoft",
+      "Microsoft Gaming division",
+      "Microsoft Office",
+      "31st on the Forbes Global 2000"
+    ],
+    "flat_answer": "The context provided does not mention any specific products developed by Microsoft. It primarily discusses companies like Anthropic, Google DeepMind, and OpenAI, focusing on their respective AI technologies and models. To answer the question about Microsoft's products, more information specifically detailing Microsoft's offerings or initiatives related to AI is required.",
+    "graphrag_answer": "Microsoft develops the following products:\n\n1. **Microsoft Office** (Source: Microsoft)\n2. **Xbox** (Source: Microsoft)\n3. **Azure** (Source: Microsoft)\n4. **Windows** (Source: Microsoft)\n\nNo additional context is needed as the information provided does list the products directly associated with Microsoft.",
+    "flat_latency_ms": 3364,
+    "graphrag_latency_ms": 1581
+  },
+  {
+    "question": "Who founded Nvidia, who is its CEO, and what GPU-related technology does Nvidia develop or create?",
+    "seed_nodes": [
+      "Nvidia"
+    ],
+    "flat_answer": "The context provided does not contain information about Nvidia, its founder, CEO, or the GPU-related technology it develops. The relevant details about Nvidia are missing from the supplied context.",
+    "graphrag_answer": "Nvidia was founded by Jensen Huang, Chris Malachowsky, and Curtis Priem (Source: Nvidia). The current CEO of Nvidia is Jensen Huang (Source: Nvidia). Nvidia develops Graphics Processing Units (GPUs), as well as related technologies like CUDA (Source: Nvidia).",
+    "flat_latency_ms": 1038,
+    "graphrag_latency_ms": 1143
+  },
+  {
+    "question": "Which companies or assets are connected to Amazon through creation, acquisition, or subsidiary relations?",
+    "seed_nodes": [
+      "Amazon",
+      "Fulfillment by Amazon",
+      "Amazon Web Services",
+      "31st on the Forbes Global 2000"
+    ],
+    "flat_answer": "The provided context does not contain any information about companies or assets specifically connected to Amazon through creation, acquisition, or subsidiary relations. \n\nMissing details include any specific references to Amazon's acquisitions, partnerships, or subsidiary ownerships linked to other companies.",
+    "graphrag_answer": "The companies or assets connected to Amazon through creation, acquisition, or subsidiary relations are:\n\n1. **Kindle e-readers** - Developed by Amazon.\n2. **Whole Foods Market** - Acquired by Amazon in August 2017.\n3. **Fulfillment by Amazon** - Created by Amazon in 2006.\n4. **Amazon Web Services (AWS)** - Created by Amazon and is a subsidiary of Amazon.\n5. **Zoox** - A subsidiary of Amazon.\n6. **Kuiper Systems** - A subsidiary of Amazon.\n7. **Metro-Goldwyn-Mayer (MGM)** - Acquired by Amazon in March 2022.\n8. **Anthropic** - Amazon invested in Anthropic and it partnered with AWS.\n9. **Saks' acquisition of Neiman Marcus** - Amazon invested in this acquisition.\n10. **OpenAI** - Amazon entered talks to invest in OpenAI. \n\nThis list includes all direct connections present in the provided context. There may be more connections that are not recorded in the context provided.",
+    "flat_latency_ms": 1435,
+    "graphrag_latency_ms": 3289
+  },
+  {
+    "question": "Who founded Apple Inc., where is it headquartered, and what product does it develop?",
+    "seed_nodes": [
+      "Apple Inc.",
+      "Apple I",
+      "OpenAI, Inc.",
+      "Facebook, Inc."
+    ],
+    "flat_answer": "The context provided does not contain information about the founders of Apple Inc., its headquarters, or the products it develops. \n\nMissing information includes:\n- Who founded Apple Inc.\n- Location of Apple Inc.'s headquarters\n- Specific products developed by Apple Inc.",
+    "graphrag_answer": "Apple Inc. was founded by Steve Jobs, Steve Wozniak, and Ronald Wayne. It is headquartered in Cupertino, California, and develops products such as the iPhone (Apple Inc. --FOUNDED_BY--> Steve Jobs; Apple Inc. --HEADQUARTERED_IN--> Cupertino, California; Apple Inc. --DEVELOPS--> iPhone).",
+    "flat_latency_ms": 1506,
+    "graphrag_latency_ms": 2133
+  },
+  {
+    "question": "Which organization created OpenAI LP, and which company invested in OpenAI LP?",
+    "seed_nodes": [
+      "OpenAI LP",
+      "OpenAI",
+      "OpenAI, Inc.",
+      "OpenAI Foundation"
+    ],
+    "flat_answer": "The context does not specify which organization created OpenAI LP nor which company invested in it. It mentions that OpenAI was founded by notable individuals and that Microsoft has invested significantly in OpenAI, but does not detail the creation of OpenAI LP or specific information regarding investments in it. \n\nKey missing details include:\n1. The specific organization that created OpenAI LP.\n2. Identification of any other companies that may have invested in OpenAI LP apart from Microsoft.",
+    "graphrag_answer": "OpenAI LP was created by OpenAI, Inc. (OpenAI --CREATED--> OpenAI LP). Microsoft invested in OpenAI LP (Microsoft --INVESTED_IN--> OpenAI LP).",
+    "flat_latency_ms": 1457,
+    "graphrag_latency_ms": 1132
+  },
+  {
+    "question": "Which entities are connected to Meta Platforms through ownership or product/platform relations?",
+    "seed_nodes": [
+      "Meta Platforms, Inc.",
+      "31st on the Forbes Global 2000"
+    ],
+    "flat_answer": "The context provided does not specify direct ownership or product/platform relations involving Meta Platforms beyond its description as part of Big Tech alongside other companies like Amazon, Apple, and Microsoft. Therefore, the missing information includes specific entities that are owned by or are products/platforms related to Meta Platforms. \n\nIn summary, without additional details, it is unclear which specific entities are connected to Meta Platforms through ownership or product/platform relations.",
+    "graphrag_answer": "Entities connected to Meta Platforms through ownership or product/platform relations include:\n\n1. Instagram (ownership)\n2. WhatsApp (ownership)\n3. Facebook (ownership)\n4. Messenger (ownership)\n5. Threads (ownership)\n6. Manus (ownership)\n\nThese connections are established through the evidence stating that Meta owns and operates these platforms (source: Meta Platforms).",
+    "flat_latency_ms": 1906,
+    "graphrag_latency_ms": 1610
+  },
+  {
+    "question": "Across the graph, which companies are connected through acquisition relationships and what are the acquired entities?",
+    "seed_nodes": [
+      "31st on the Forbes Global 2000"
+    ],
+    "flat_answer": "The context provided does not contain specific information about acquisition relationships between the companies mentioned (Anthropic, Google DeepMind, and IBM) or details about any acquired entities. \n\nWhat is missing:\n- Explicit details regarding which companies have acquired others and the names of the entities involved in those acquisitions. \n\nAs of now, based on the context, I cannot provide an answer regarding the acquisition relationships and acquired entities.",
+    "graphrag_answer": "The supplied context does not provide any information about specific acquisition relationships between companies or the entities acquired. It mainly focuses on Meta Platforms, Inc. and its ownership of various platforms like Instagram, WhatsApp, and Facebook, but there are no details about acquisitions or the acquired entities. Additional information regarding acquisitions and which companies are involved is needed to answer the question accurately.",
+    "flat_latency_ms": 1769,
+    "graphrag_latency_ms": 1204
+  }
+]
